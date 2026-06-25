@@ -1,0 +1,357 @@
+﻿level1_name,level1_url,level2_name,level2_url,level3_name,level3_url,product_count,is_strict_level3
+半导体,https://www.mouser.cn/c/semiconductors/,无线和射频半导体,https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/,PIN 二极管,https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/pin-diodes/,603,True
+半导体,https://www.mouser.cn/c/semiconductors/,无线和射频半导体,https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/,无线和射频集成电路,https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/wireless-rf-integrated-circuits/,15607,True
+半导体,https://www.mouser.cn/c/semiconductors/,无线和射频半导体,https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/,射频晶体管,https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/transistors-rf/,920,True
+半导体,https://www.mouser.cn/c/semiconductors/,无线和射频半导体,https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/,射频循环器,https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/rf-circulators/,2354,True
+半导体,https://www.mouser.cn/c/semiconductors/,无线和射频半导体,https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/,射频隔离器,https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/rf-isolators/,1367,True
+半导体,https://www.mouser.cn/c/semiconductors/,分立半导体,https://www.mouser.cn/c/semiconductors/discrete-semiconductors/,二极管与整流器,https://www.mouser.cn/c/semiconductors/discrete-semiconductors/diodes-rectifiers/,177922,True
+半导体,https://www.mouser.cn/c/semiconductors/,分立半导体,https://www.mouser.cn/c/semiconductors/discrete-semiconductors/,分立元件和电源模块,https://www.mouser.cn/c/semiconductors/discrete-semiconductors/discrete-power-modules/,5118,True
+半导体,https://www.mouser.cn/c/semiconductors/,分立半导体,https://www.mouser.cn/c/semiconductors/discrete-semiconductors/,晶体管,https://www.mouser.cn/c/semiconductors/discrete-semiconductors/transistors/,43613,True
+半导体,https://www.mouser.cn/c/semiconductors/,分立半导体,https://www.mouser.cn/c/semiconductors/discrete-semiconductors/,晶闸管,https://www.mouser.cn/c/semiconductors/discrete-semiconductors/thyristors/,7005,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,eMMC,https://www.mouser.cn/c/semiconductors/memory-ics/emmc/,194,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,F-RAM,https://www.mouser.cn/c/semiconductors/memory-ics/f-ram/,407,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,NAND闪存,https://www.mouser.cn/c/semiconductors/memory-ics/nand-flash/,702,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,NOR闪存,https://www.mouser.cn/c/semiconductors/memory-ics/nor-flash/,6614,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,NVRAM,https://www.mouser.cn/c/semiconductors/memory-ics/nvram/,277,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,可擦除可编程ROM,https://www.mouser.cn/c/semiconductors/memory-ics/eprom/,80,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,电可擦除可编程只读存储器,https://www.mouser.cn/c/semiconductors/memory-ics/eeprom/,5258,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,动态随机存取存储器,https://www.mouser.cn/c/semiconductors/memory-ics/dram/,2860,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,托管型NAND,https://www.mouser.cn/c/semiconductors/memory-ics/managed-nand/,60,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,存储器,https://www.mouser.cn/c/semiconductors/memory-ics/storage/,4857,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,存储器 IC 开发工具,https://www.mouser.cn/c/semiconductors/memory-ics/memory-ic-development-tools/,139,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,存储器控制器,https://www.mouser.cn/c/semiconductors/memory-ics/memory-controllers/,32,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,存储器模块和存储卡,https://www.mouser.cn/c/semiconductors/memory-ics/memory-modules-memory-cards/,3411,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,先进先出,https://www.mouser.cn/c/semiconductors/memory-ics/fifo/,139,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,多芯片封装,https://www.mouser.cn/c/semiconductors/memory-ics/multichip-packages/,23,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,通用闪存存储器 - UFS,https://www.mouser.cn/c/semiconductors/memory-ics/universal-flash-storage-ufs/,109,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,静态随机存取存储器,https://www.mouser.cn/c/semiconductors/memory-ics/sram/,11769,True
+半导体,https://www.mouser.cn/c/semiconductors/,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,磁阻随机存取存储器 (MRAM),https://www.mouser.cn/c/semiconductors/memory-ics/mram/,653,True
+半导体,https://www.mouser.cn/c/semiconductors/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,CPLD - 复杂可编程逻辑器件,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/cpld-complex-programmable-logic-devices/,511,True
+半导体,https://www.mouser.cn/c/semiconductors/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,CPU - 中央处理器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/cpu-central-processing-units/,1103,True
+半导体,https://www.mouser.cn/c/semiconductors/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,EEPLD - 电子擦除可编程逻辑设备,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/eepld-electronically-erasable-programmable-logic-devices/,58,True
+半导体,https://www.mouser.cn/c/semiconductors/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,FPGA - 现场可编程门阵列,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/fpga-field-programmable-gate-array/,12322,True
+半导体,https://www.mouser.cn/c/semiconductors/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,FPGA-配置存储器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/fpga-configuration-memory/,26,True
+半导体,https://www.mouser.cn/c/semiconductors/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,RF片上系统 - SoC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/rf-system-on-a-chip-soc/,1751,True
+半导体,https://www.mouser.cn/c/semiconductors/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,SPLD - 简单可编程逻辑器件,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/spld-simple-programmable-logic-devices/,80,True
+半导体,https://www.mouser.cn/c/semiconductors/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,片上系统 - SoC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/systems-on-a-chip-soc/,110,True
+半导体,https://www.mouser.cn/c/semiconductors/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,处理器 - 专门应用,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/processors-application-specialized/,809,True
+半导体,https://www.mouser.cn/c/semiconductors/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,微处理器 - MPU,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/microprocessors-mpu/,2157,True
+半导体,https://www.mouser.cn/c/semiconductors/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,微控制器 - MCU,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/microcontrollers-mcu/,52646,True
+半导体,https://www.mouser.cn/c/semiconductors/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,"数字信号处理器和控制器 - DSP, DSC",https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/digital-signal-processors-controllers-dsp-dsc/,3991,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,开关 IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/switch-ics/,9712,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,无线和射频集成电路,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/wireless-rf-integrated-circuits/,15607,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,计数器 IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/counter-ics/,484,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,可编程逻辑 IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/programmable-logic-ics/,12997,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,电源管理 IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/power-management-ics/,110957,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,有源滤波器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/active-filter/,438,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,存储器 IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/memory-ics/,37366,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,光耦合器/光电耦合器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/optocouplers-photocouplers/,11120,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,多媒体 IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/multimedia-ics/,524,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,安全IC/认证IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/security-ics-authentication-ics/,445,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,均衡器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/equalizers/,293,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,芯片组,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/chipsets/,54,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,时钟和计时器IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/clock-timer-ics/,6083,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,驱动器IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/driver-ics/,4928,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,放大器 IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/amplifier-ics/,21061,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,音频 IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/audio-ics/,3187,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,通信及网络 IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/communication-networking-ics/,1765,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,接口 IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/interface-ics/,17491,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,逻辑集成电路,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/logic-ics/,19392,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,75564,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,数字电位器 IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/digital-potentiometer-ics/,2064,True
+半导体,https://www.mouser.cn/c/semiconductors/,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,数据转换器IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/data-converter-ics/,17955,True
+LED照明元件,https://www.mouser.cn/c/optoelectronics/led-lighting/,,,LED - 发光二极管,https://www.mouser.cn/c/optoelectronics/led-lighting/leds-light-emitting-diodes/,60130,False
+LED照明元件,https://www.mouser.cn/c/optoelectronics/led-lighting/,,,LED灯泡与模块,https://www.mouser.cn/c/optoelectronics/led-lighting/led-bulbs-modules/,70925,False
+LED照明元件,https://www.mouser.cn/c/optoelectronics/led-lighting/,,,LED照明电子器件,https://www.mouser.cn/c/optoelectronics/led-lighting/led-lighting-electronics/,8306,False
+LED照明元件,https://www.mouser.cn/c/optoelectronics/led-lighting/,,,LED照明机械器件,https://www.mouser.cn/c/optoelectronics/led-lighting/led-lighting-mechanical/,739,False
+LED照明元件,https://www.mouser.cn/c/optoelectronics/led-lighting/,,,LED照明光学器件,https://www.mouser.cn/c/optoelectronics/led-lighting/led-lighting-optics/,4175,False
+LED照明元件,https://www.mouser.cn/c/optoelectronics/led-lighting/,,,照明连接器,https://www.mouser.cn/c/optoelectronics/led-lighting/lighting-connectors/,1598,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,人机界面与工业计算机,https://www.mouser.cn/c/industrial-automation/hmi-industrial-pcs/,9045,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,工具、测试设备与硬件,https://www.mouser.cn/c/industrial-automation/tools-test-equipment-hardware/,53102,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,电机与电机驱动器,https://www.mouser.cn/c/industrial-automation/motors-motor-drives/,64396,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,电线与电缆管理,https://www.mouser.cn/c/industrial-automation/wire-cable-management/,120337,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,电线与线缆组件,https://www.mouser.cn/c/industrial-automation/wire-cable-assemblies/,631063,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,电源产品,https://www.mouser.cn/c/industrial-automation/power-products/,119891,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,机壳产品与机架,https://www.mouser.cn/c/industrial-automation/enclosures-racks/,37698,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,机器人,https://www.mouser.cn/c/industrial-automation/robotics/,901,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,网络与通信产品,https://www.mouser.cn/c/industrial-automation/network-communications/,25255,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,传感器与换能器,https://www.mouser.cn/c/industrial-automation/sensors-transducers/,276509,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,现场I/O,https://www.mouser.cn/c/industrial-automation/field-i-o/,5850,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,按钮开关与机电开关,https://www.mouser.cn/c/industrial-automation/pushbuttons-electromechanical-switches/,162169,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,面板表,https://www.mouser.cn/c/industrial-automation/panel-meters/,14905,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,阀门,https://www.mouser.cn/c/industrial-automation/valves/,360,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,热管理产品,https://www.mouser.cn/c/industrial-automation/thermal-management-products/,25637,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,接线端子与连接器,https://www.mouser.cn/c/industrial-automation/terminal-blocks-connectors/,90065,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,接触器与继电器,https://www.mouser.cn/c/industrial-automation/contactors-relays/,79170,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,控制器,https://www.mouser.cn/c/industrial-automation/controllers/,10494,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,断路器、浪涌保护器与保险丝,https://www.mouser.cn/c/industrial-automation/circuit-breakers-surge-protectors-fuses/,211680,False
+工业自动化,https://www.mouser.cn/c/industrial-automation/,,,照明与指示产品,https://www.mouser.cn/c/industrial-automation/lighting-indication/,34310,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,3D打印和配件,https://www.mouser.cn/c/tools-supplies/3d-printing-accessories/,289,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,干擦拭布,https://www.mouser.cn/c/tools-supplies/dry-wipes/,81,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,工具,https://www.mouser.cn/c/tools-supplies/tools/,93042,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,化学物质,https://www.mouser.cn/c/tools-supplies/chemicals/,3887,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,存储箱与外壳,https://www.mouser.cn/c/tools-supplies/storage-boxes-cases/,577,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,防静电控制产品,https://www.mouser.cn/c/tools-supplies/anti-static-control-products/,4750,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,制造商/DIY、教育套件,https://www.mouser.cn/c/tools-supplies/maker-diy-educational/,393,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,刷子,https://www.mouser.cn/c/tools-supplies/brushes/,277,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,标签和工业警告标志,https://www.mouser.cn/c/tools-supplies/labels-industrial-warning-signs/,3327,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,配件,https://www.mouser.cn/c/tools-supplies/accessories/,3846,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,原型产品,https://www.mouser.cn/c/tools-supplies/prototyping-products/,24515,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,胶带,https://www.mouser.cn/c/tools-supplies/adhesive-tapes/,4723,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,预饱和擦拭布,https://www.mouser.cn/c/tools-supplies/pre-saturated-wipes/,33,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,焊接,https://www.mouser.cn/c/tools-supplies/soldering/,5497,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,液体分配器和瓶子,https://www.mouser.cn/c/tools-supplies/liquid-dispensers-bottles/,1164,False
+工具与耗材,https://www.mouser.cn/c/tools-supplies/,,,棉签,https://www.mouser.cn/c/tools-supplies/swabs/,97,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,LED 照明开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/led-lighting-development-tools/,1072,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,开发软件,https://www.mouser.cn/c/semiconductors/engineering-development-tools/development-software/,2023,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,可编程逻辑 IC 开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/programmable-logic-ic-development-tools/,640,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,电源管理IC开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/power-management-ic-development-tools/,11373,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,存储器 IC 开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/memory-ic-development-tools/,139,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,光电开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/optoelectronic-development-tools/,2569,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,光纤开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/fiber-optic-development-tools/,47,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,传感器开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/sensor-development-tools/,3624,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,各种套件,https://www.mouser.cn/c/semiconductors/engineering-development-tools/assortment-kits/,5306,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,安全/认证开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/security-authentication-development-tools/,102,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,显示开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/display-development-tools/,936,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,射频/无线开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/rf-wireless-development-tools/,16695,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,通信开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/communication-development-tools/,17382,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,嵌入式工具与配件,https://www.mouser.cn/c/semiconductors/engineering-development-tools/embedded-tools-accessories/,4134,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,嵌入式处理器开发套件,https://www.mouser.cn/c/semiconductors/engineering-development-tools/embedded-processor-development-kits/,3399,False
+工程技术开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/,,,模拟与数字IC开发工具,https://www.mouser.cn/c/semiconductors/engineering-development-tools/analog-digital-ic-development-tools/,19660,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,EMI 滤波器 / EMI 抑制,https://www.mouser.cn/c/passive-components/emi-filters-emi-suppression/,45606,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,天线,https://www.mouser.cn/c/passive-components/antennas/,11496,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,天线配件,https://www.mouser.cn/c/passive-components/antenna-accessories/,885,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,电位器、微调器和变阻器,https://www.mouser.cn/c/passive-components/potentiometers-trimmers-rheostats/,46538,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,电阻器,https://www.mouser.cn/c/passive-components/resistors/,2362867,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,电容器,https://www.mouser.cn/c/passive-components/capacitors/,1755348,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,电感器、扼流圈与线圈,https://www.mouser.cn/c/passive-components/inductors-chokes-coils/,128830,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,压敏电阻,https://www.mouser.cn/c/passive-components/varistors/,20931,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,信号调节,https://www.mouser.cn/c/passive-components/signal-conditioning/,10169,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,音频变压器/信号变压器,https://www.mouser.cn/c/passive-components/audio-transformers-signal-transformers/,4559,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,热敏电阻 - NTC,https://www.mouser.cn/c/passive-components/thermistors-ntc/,8445,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,热敏电阻 - PTC,https://www.mouser.cn/c/passive-components/thermistors-ptc/,1049,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,铁氧体,https://www.mouser.cn/c/passive-components/ferrites/,10827,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,编码器,https://www.mouser.cn/c/passive-components/encoders/,7567,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,频率控制器和定时装置,https://www.mouser.cn/c/passive-components/frequency-control-timing-devices/,245013,False
+无源元件,https://www.mouser.cn/c/passive-components/,,,滤波器,https://www.mouser.cn/c/passive-components/filters/,69138,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,FFC/FPC跳线电缆,https://www.mouser.cn/c/wire-cable/ffc-fpc-jumper-cables/,17370,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,太阳能电缆,https://www.mouser.cn/c/wire-cable/solar-cable/,35,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,电线与电缆管理,https://www.mouser.cn/c/wire-cable/wire-cable-management/,106407,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,电缆组件,https://www.mouser.cn/c/wire-cable/cable-assemblies/,565427,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,汇流排,https://www.mouser.cn/c/wire-cable/bus-bar-wire/,26,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,光纤,https://www.mouser.cn/c/wire-cable/fiber-optic/,50408,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,光纤线缆,https://www.mouser.cn/c/wire-cable/fiber-optic-cables/,4364,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,同轴电缆,https://www.mouser.cn/c/wire-cable/coaxial-cables/,2744,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,多芯电缆,https://www.mouser.cn/c/wire-cable/multi-conductor-cables/,25303,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,连接线,https://www.mouser.cn/c/wire-cable/hook-up-wire/,11784,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,测试导线,https://www.mouser.cn/c/wire-cable/test-lead-wire/,116,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,扁平电缆,https://www.mouser.cn/c/wire-cable/flat-cables/,5139,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,绕线,https://www.mouser.cn/c/wire-cable/wire-wrap-wire/,35,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,接地线和接地编织带,https://www.mouser.cn/c/wire-cable/ground-wire-ground-braid/,448,False
+电线与电缆,https://www.mouser.cn/c/wire-cable/,,,磁性电线,https://www.mouser.cn/c/wire-cable/magnet-wire/,23,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,ESD保护二极管/TVS二极管,https://www.mouser.cn/c/circuit-protection/esd-protection-diodes-tvs-diodes/,77825,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,LED保护设备,https://www.mouser.cn/c/circuit-protection/led-protection-devices/,193,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,气体放电管 - GDT /气体等离子体避雷器,https://www.mouser.cn/c/circuit-protection/gas-discharge-tubes-gdts-gas-plasma-arrestors/,3158,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,电路保护套件,https://www.mouser.cn/c/circuit-protection/circuit-protection-kits/,437,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,电源排插,https://www.mouser.cn/c/circuit-protection/power-outlet-strips/,4615,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,仪表插座,https://www.mouser.cn/c/circuit-protection/meter-sockets/,439,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,压敏电阻,https://www.mouser.cn/c/circuit-protection/varistors/,20931,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,自恢复保险丝—PPTC,https://www.mouser.cn/c/circuit-protection/resettable-fuses-pptc/,3122,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,保险丝,https://www.mouser.cn/c/circuit-protection/fuses/,48396,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,保险丝座,https://www.mouser.cn/c/circuit-protection/fuse-holders/,8061,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,热敏电阻,https://www.mouser.cn/c/circuit-protection/thermistors/,13482,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,配电盘和负载中心,https://www.mouser.cn/c/circuit-protection/panelboards-load-centers/,2313,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,配电盘和负载中心配件,https://www.mouser.cn/c/circuit-protection/panelboards-load-centers-accessories/,1050,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,浪涌保护器件 - SPD,https://www.mouser.cn/c/circuit-protection/surge-protective-devices-spd/,13344,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,断路器与附件,https://www.mouser.cn/c/circuit-protection/circuit-breakers-accessories/,165232,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,晶闸管,https://www.mouser.cn/c/circuit-protection/thyristors/,6664,False
+电路保护,https://www.mouser.cn/c/circuit-protection/,,,温度保险丝,https://www.mouser.cn/c/circuit-protection/thermal-cutoffs/,1565,False
+电源,https://www.mouser.cn/c/power/,,,DC/DC转换器,https://www.mouser.cn/c/power/dc-dc-converters/,60210,False
+电源,https://www.mouser.cn/c/power/,,,太阳能板和太阳能电池,https://www.mouser.cn/c/power/solar-panels-solar-cells/,134,False
+电源,https://www.mouser.cn/c/power/,,,冗余模块,https://www.mouser.cn/c/power/redundancy-modules/,95,False
+电源,https://www.mouser.cn/c/power/,,,功率调节,https://www.mouser.cn/c/power/power-condition/,18138,False
+电源,https://www.mouser.cn/c/power/,,,电动汽车,https://www.mouser.cn/c/power/e-mobility/,3123,False
+电源,https://www.mouser.cn/c/power/,,,电池,https://www.mouser.cn/c/power/batteries/,2613,False
+电源,https://www.mouser.cn/c/power/,,,电池充电器,https://www.mouser.cn/c/power/battery-chargers/,577,False
+电源,https://www.mouser.cn/c/power/,,,电池座、卡扣和接头,https://www.mouser.cn/c/power/battery-holders-clips-contacts/,2032,False
+电源,https://www.mouser.cn/c/power/,,,电源,https://www.mouser.cn/c/power/power-supplies/,101560,False
+电源,https://www.mouser.cn/c/power/,,,电源管理 IC,https://www.mouser.cn/c/power/power-management-ics/,106276,False
+电源,https://www.mouser.cn/c/power/,,,交流电源线,https://www.mouser.cn/c/power/ac-power-cords/,4497,False
+电源,https://www.mouser.cn/c/power/,,,交流电源插头和插座,https://www.mouser.cn/c/power/ac-power-plugs-receptacles/,2873,False
+电源,https://www.mouser.cn/c/power/,,,交流电源输入模块,https://www.mouser.cn/c/power/ac-power-entry-modules/,6280,False
+电源,https://www.mouser.cn/c/power/,,,直流电源连接器,https://www.mouser.cn/c/power/dc-power-connectors/,1231,False
+电源,https://www.mouser.cn/c/power/,,,直流电源线,https://www.mouser.cn/c/power/dc-power-cords/,1026,False
+电源,https://www.mouser.cn/c/power/,,,变压器,https://www.mouser.cn/c/power/transformers/,22248,False
+电源,https://www.mouser.cn/c/power/,,,逆变器,https://www.mouser.cn/c/power/power-inverters/,484,False
+电源,https://www.mouser.cn/c/power/,,,超级电容器,https://www.mouser.cn/c/power/supercapacitors/,1426,False
+电源,https://www.mouser.cn/c/power/,,,缓冲器模块,https://www.mouser.cn/c/power/buffer-modules/,34,False
+半导体,https://www.mouser.cn/c/semiconductors/,,,无线和射频半导体,https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/,20851,False
+半导体,https://www.mouser.cn/c/semiconductors/,,,分立半导体,https://www.mouser.cn/c/semiconductors/discrete-semiconductors/,233658,False
+半导体,https://www.mouser.cn/c/semiconductors/,,,存储器 IC,https://www.mouser.cn/c/semiconductors/memory-ics/,37584,False
+半导体,https://www.mouser.cn/c/semiconductors/,,,嵌入式处理器和控制器,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/,75564,False
+半导体,https://www.mouser.cn/c/semiconductors/,,,集成电路 - IC,https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/,369487,False
+机电产品,https://www.mouser.cn/c/electromechanical/,,,开关,https://www.mouser.cn/c/electromechanical/switches/,291284,False
+机电产品,https://www.mouser.cn/c/electromechanical/,,,打印机,https://www.mouser.cn/c/electromechanical/printers/,2412,False
+机电产品,https://www.mouser.cn/c/electromechanical/,,,电机与驱动器,https://www.mouser.cn/c/electromechanical/motors-drives/,63768,False
+机电产品,https://www.mouser.cn/c/electromechanical/,,,音频设备,https://www.mouser.cn/c/electromechanical/audio-devices/,7853,False
+机电产品,https://www.mouser.cn/c/electromechanical/,,,继电器、接触器和螺线管,https://www.mouser.cn/c/electromechanical/relays-contactors-solenoids/,101367,False
+机电产品,https://www.mouser.cn/c/electromechanical/,,,旋钮和转盘,https://www.mouser.cn/c/electromechanical/knobs-dials/,2843,False
+机电产品,https://www.mouser.cn/c/electromechanical/,,,断路器,https://www.mouser.cn/c/electromechanical/circuit-breakers/,151916,False
+机电产品,https://www.mouser.cn/c/electromechanical/,,,硬件,https://www.mouser.cn/c/electromechanical/hardware/,152346,False
+机电产品,https://www.mouser.cn/c/electromechanical/,,,编码器,https://www.mouser.cn/c/electromechanical/encoders/,7567,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,DIN导轨式机壳产品,https://www.mouser.cn/c/enclosures/din-rail-mount-enclosures/,1942,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,电气外壳配件,https://www.mouser.cn/c/enclosures/electrical-enclosure-accessories/,7224,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,电池盒,https://www.mouser.cn/c/enclosures/battery-enclosures/,251,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,台式与机架式面板机壳产品,https://www.mouser.cn/c/enclosures/desktop-rack-mount-panel-enclosures/,336,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,存储箱与外壳,https://www.mouser.cn/c/enclosures/storage-boxes-cases/,577,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,单板计算机外壳,https://www.mouser.cn/c/enclosures/enclosures-for-single-board-computing/,255,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,按钮机壳产品,https://www.mouser.cn/c/enclosures/pushbutton-enclosures/,489,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,独立式面板机壳产品,https://www.mouser.cn/c/enclosures/freestanding-panel-enclosures/,349,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,架类及柜类产品,https://www.mouser.cn/c/enclosures/racks-cabinets/,15420,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,接头盒,https://www.mouser.cn/c/enclosures/splice-enclosures/,50,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,接线盒,https://www.mouser.cn/c/enclosures/junction-boxes/,3065,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,落地式面板机壳产品,https://www.mouser.cn/c/enclosures/floor-mount-panel-enclosures/,184,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,罩类、盒类及壳类产品,https://www.mouser.cn/c/enclosures/enclosures-boxes-cases/,8972,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,微型机壳 - 工业级,https://www.mouser.cn/c/enclosures/miniature-cases-industrial/,3539,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,操作员控制台机壳产品,https://www.mouser.cn/c/enclosures/operator-console-enclosures/,320,False
+机壳产品,https://www.mouser.cn/c/enclosures/,,,壁挂式面板机壳产品,https://www.mouser.cn/c/enclosures/wall-mount-panel-enclosures/,4665,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,LED,https://www.mouser.cn/c/optoelectronics/leds/,60130,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,LED指示元件,https://www.mouser.cn/c/optoelectronics/led-indication/,128743,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,LED照明元件,https://www.mouser.cn/c/optoelectronics/led-lighting/,145873,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,光纤,https://www.mouser.cn/c/optoelectronics/fiber-optics/,70526,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,光学开关,https://www.mouser.cn/c/optoelectronics/optical-switches/,1182,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,光学探测器和传感器,https://www.mouser.cn/c/optoelectronics/optical-detectors-sensors/,11612,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,光耦合器/光电耦合器,https://www.mouser.cn/c/optoelectronics/optocouplers-photocouplers/,18864,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,灯具、灯座及配件,https://www.mouser.cn/c/optoelectronics/lamps-holders-accessories/,2661,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,红外通信,https://www.mouser.cn/c/optoelectronics/infrared-communications/,2383,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,驱动器,https://www.mouser.cn/c/optoelectronics/drivers/,4928,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,相机和配件,https://www.mouser.cn/c/optoelectronics/cameras-accessories/,2632,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,背光元器件,https://www.mouser.cn/c/optoelectronics/backlighting-components/,106,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,显示器,https://www.mouser.cn/c/optoelectronics/displays/,8113,False
+光电子产品,https://www.mouser.cn/c/optoelectronics/,,,激光,https://www.mouser.cn/c/optoelectronics/lasers/,262,False
+传感器,https://www.mouser.cn/c/sensors/,,,力传感器与测压元件,https://www.mouser.cn/c/sensors/force-sensors-load-cells/,2373,False
+传感器,https://www.mouser.cn/c/sensors/,,,工业力传感器与称重传感器,https://www.mouser.cn/c/sensors/force-sensors-load-cells-industrial/,1668,False
+传感器,https://www.mouser.cn/c/sensors/,,,工业接近传感器,https://www.mouser.cn/c/sensors/proximity-sensors-industrial/,11525,False
+传感器,https://www.mouser.cn/c/sensors/,,,电流传感器,https://www.mouser.cn/c/sensors/current-sensors/,4740,False
+传感器,https://www.mouser.cn/c/sensors/,,,电容触摸传感器,https://www.mouser.cn/c/sensors/capacitive-touch-sensors/,258,False
+传感器,https://www.mouser.cn/c/sensors/,,,生物计量传感器,https://www.mouser.cn/c/sensors/biometric-sensors/,50,False
+传感器,https://www.mouser.cn/c/sensors/,,,压力传感器,https://www.mouser.cn/c/sensors/pressure-sensors/,229688,False
+传感器,https://www.mouser.cn/c/sensors/,,,光学传感器,https://www.mouser.cn/c/sensors/optical-sensors/,20532,False
+传感器,https://www.mouser.cn/c/sensors/,,,传感器开发工具,https://www.mouser.cn/c/sensors/sensor-development-tools/,3624,False
+传感器,https://www.mouser.cn/c/sensors/,,,传感器硬件与配件,https://www.mouser.cn/c/sensors/sensor-hardware-accessories/,4194,False
+传感器,https://www.mouser.cn/c/sensors/,,,运动与定位传感器,https://www.mouser.cn/c/sensors/motion-position-sensors/,10407,False
+传感器,https://www.mouser.cn/c/sensors/,,,近程传感器,https://www.mouser.cn/c/sensors/proximity-sensors/,13334,False
+传感器,https://www.mouser.cn/c/sensors/,,,条形码阅读器,https://www.mouser.cn/c/sensors/barcode-readers/,922,False
+传感器,https://www.mouser.cn/c/sensors/,,,环境传感器,https://www.mouser.cn/c/sensors/environmental-sensors/,1464,False
+传感器,https://www.mouser.cn/c/sensors/,,,视觉传感器,https://www.mouser.cn/c/sensors/vision-sensors/,1066,False
+传感器,https://www.mouser.cn/c/sensors/,,,线性位移传感器,https://www.mouser.cn/c/sensors/linear-displacement-sensors/,1532,False
+传感器,https://www.mouser.cn/c/sensors/,,,音频传感器,https://www.mouser.cn/c/sensors/audio-sensors/,748,False
+传感器,https://www.mouser.cn/c/sensors/,,,流量传感器,https://www.mouser.cn/c/sensors/flow-sensors/,394,False
+传感器,https://www.mouser.cn/c/sensors/,,,流量传感器 - 工业用,https://www.mouser.cn/c/sensors/flow-sensors-industrial/,81,False
+传感器,https://www.mouser.cn/c/sensors/,,,液位传感器,https://www.mouser.cn/c/sensors/level-sensors/,1064,False
+传感器,https://www.mouser.cn/c/sensors/,,,温度传感器,https://www.mouser.cn/c/sensors/temperature-sensors/,15231,False
+传感器,https://www.mouser.cn/c/sensors/,,,编码器,https://www.mouser.cn/c/sensors/encoders/,7567,False
+传感器,https://www.mouser.cn/c/sensors/,,,磁性传感器,https://www.mouser.cn/c/sensors/magnetic-sensors/,4265,False
+连接器,https://www.mouser.cn/c/connectors/,,,D-Sub连接器,https://www.mouser.cn/c/connectors/d-sub-connectors/,227357,False
+连接器,https://www.mouser.cn/c/connectors/,,,FFC/FPC,https://www.mouser.cn/c/connectors/ffc-fpc/,27866,False
+连接器,https://www.mouser.cn/c/connectors/,,,I/O 连接器,https://www.mouser.cn/c/connectors/i-o-connectors/,4532,False
+连接器,https://www.mouser.cn/c/connectors/,,,IC 与器件插座,https://www.mouser.cn/c/connectors/ic-component-sockets/,36586,False
+连接器,https://www.mouser.cn/c/connectors/,,,IEEE 1394连接器,https://www.mouser.cn/c/connectors/ieee-1394-connectors/,45,False
+连接器,https://www.mouser.cn/c/connectors/,,,USB连接器,https://www.mouser.cn/c/connectors/usb-connectors/,3571,False
+连接器,https://www.mouser.cn/c/connectors/,,,太阳能连接器/光伏连接器,https://www.mouser.cn/c/connectors/solar-connectors-photovoltaic-connectors/,472,False
+连接器,https://www.mouser.cn/c/connectors/,,,未分类连接器,https://www.mouser.cn/c/connectors/unspecified-connectors/,538,False
+连接器,https://www.mouser.cn/c/connectors/,,,卡缘连接器,https://www.mouser.cn/c/connectors/card-edge-connectors/,455109,False
+连接器,https://www.mouser.cn/c/connectors/,,,电动汽车连接器,https://www.mouser.cn/c/connectors/ev-connectors/,2312,False
+连接器,https://www.mouser.cn/c/connectors/,,,电线与电缆,https://www.mouser.cn/c/connectors/wire-cable/,753758,False
+连接器,https://www.mouser.cn/c/connectors/,,,电缆组件,https://www.mouser.cn/c/connectors/cable-assemblies/,566034,False
+连接器,https://www.mouser.cn/c/connectors/,,,电源连接器,https://www.mouser.cn/c/connectors/power-connectors/,66138,False
+连接器,https://www.mouser.cn/c/connectors/,,,存储器连接器,https://www.mouser.cn/c/connectors/memory-connectors/,1364,False
+连接器,https://www.mouser.cn/c/connectors/,,,光纤军用规格连接器,https://www.mouser.cn/c/connectors/fiber-optic-mil-spec-connectors/,380,False
+连接器,https://www.mouser.cn/c/connectors/,,,光纤连接器,https://www.mouser.cn/c/connectors/fiber-optic-connectors/,12008,False
+连接器,https://www.mouser.cn/c/connectors/,,,军用规格/军用类型,https://www.mouser.cn/c/connectors/mil-spec-mil-type/,1639258,False
+连接器,https://www.mouser.cn/c/connectors/,,,汽车连接器,https://www.mouser.cn/c/connectors/automotive-connectors/,36685,False
+连接器,https://www.mouser.cn/c/connectors/,,,板对板与夹层连接器,https://www.mouser.cn/c/connectors/board-to-board-mezzanine-connectors/,153986,False
+连接器,https://www.mouser.cn/c/connectors/,,,背板连接器,https://www.mouser.cn/c/connectors/backplane-connectors/,27835,False
+连接器,https://www.mouser.cn/c/connectors/,,,音频与视频连接器,https://www.mouser.cn/c/connectors/audio-video-connectors/,9539,False
+连接器,https://www.mouser.cn/c/connectors/,,,圆形连接器,https://www.mouser.cn/c/connectors/circular-connectors/,1728401,False
+连接器,https://www.mouser.cn/c/connectors/,,,射频互连,https://www.mouser.cn/c/connectors/rf-interconnects/,189804,False
+连接器,https://www.mouser.cn/c/connectors/,,,接线系统,https://www.mouser.cn/c/connectors/junction-systems/,1727,False
+连接器,https://www.mouser.cn/c/connectors/,,,接线端子,https://www.mouser.cn/c/connectors/terminal-blocks/,119898,False
+连接器,https://www.mouser.cn/c/connectors/,,,集管和线壳,https://www.mouser.cn/c/connectors/headers-wire-housings/,360867,False
+连接器,https://www.mouser.cn/c/connectors/,,,照明连接器,https://www.mouser.cn/c/connectors/lighting-connectors/,1598,False
+连接器,https://www.mouser.cn/c/connectors/,,,触点探头,https://www.mouser.cn/c/connectors/contact-probes/,2015,False
+连接器,https://www.mouser.cn/c/connectors/,,,数据总线元器件,https://www.mouser.cn/c/connectors/data-bus-components/,621,False
+连接器,https://www.mouser.cn/c/connectors/,,,模块式连接器/以太网连接器,https://www.mouser.cn/c/connectors/modular-connectors-ethernet-connectors/,14970,False
+连接器,https://www.mouser.cn/c/connectors/,,,管脚和插座连接器,https://www.mouser.cn/c/connectors/pin-socket-connectors/,7177,False
+连接器,https://www.mouser.cn/c/connectors/,,,端子,https://www.mouser.cn/c/connectors/terminals/,34325,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,LAN/电信/电缆测试,https://www.mouser.cn/c/test-measurement/lan-telecom-cable-testing/,279,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,RF 测试设备,https://www.mouser.cn/c/test-measurement/rf-test-equipment/,171,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,RF测试电缆,https://www.mouser.cn/c/test-measurement/rf-test-cables/,532,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,十进盒,https://www.mouser.cn/c/test-measurement/decade-boxes/,28,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,万用表与电压表,https://www.mouser.cn/c/test-measurement/multimeters-voltmeters/,560,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,元件测试仪,https://www.mouser.cn/c/test-measurement/component-testers/,125,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,分析仪,https://www.mouser.cn/c/test-measurement/analyzers/,222,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,示波器,https://www.mouser.cn/c/test-measurement/oscilloscopes/,726,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,电池测试机,https://www.mouser.cn/c/test-measurement/battery-testers/,22,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,电源 - 台式,https://www.mouser.cn/c/test-measurement/power-supplies-bench-top/,445,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,光纤测试,https://www.mouser.cn/c/test-measurement/fiber-optic-testing/,243,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,环境检测设备,https://www.mouser.cn/c/test-measurement/environmental-test-equipment/,624,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,直流电子负载,https://www.mouser.cn/c/test-measurement/dc-electronic-loads/,69,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,空气质量检测仪与气体探测器,https://www.mouser.cn/c/test-measurement/air-quality-meters-gas-detectors/,35,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,函数发生器与合成器,https://www.mouser.cn/c/test-measurement/function-generators-synthesizers/,179,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,面板表,https://www.mouser.cn/c/test-measurement/panel-meters/,14905,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,音频/视频测试设备,https://www.mouser.cn/c/test-measurement/audio-video-test-equipment/,15,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,测试设备电源线,https://www.mouser.cn/c/test-measurement/test-equipment-power-cords/,4497,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,测试设备配件,https://www.mouser.cn/c/test-measurement/test-equipment-accessories/,11815,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,绝缘测试器/兆欧计,https://www.mouser.cn/c/test-measurement/insulation-testers-megohmmeters/,50,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,热像仪,https://www.mouser.cn/c/test-measurement/thermal-imaging-cameras/,255,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,校准、保修与服务计划,https://www.mouser.cn/c/test-measurement/calibration-warranties-service-plans/,4185,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,校验设备,https://www.mouser.cn/c/test-measurement/calibration-equipment/,1161,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,温度计,https://www.mouser.cn/c/test-measurement/thermometers/,86,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,频率计数器,https://www.mouser.cn/c/test-measurement/frequency-counters/,42,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,数据记录与采集,https://www.mouser.cn/c/test-measurement/datalogging-acquisition/,673,False
+测试与测量,https://www.mouser.cn/c/test-measurement/,,,源测量单元—SMU,https://www.mouser.cn/c/test-measurement/source-measure-units-smus/,108,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,LED散热片和散热基板,https://www.mouser.cn/c/thermal-management/led-heat-sinks-thermal-substrates/,138,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,Peltier热电模块,https://www.mouser.cn/c/thermal-management/thermoelectric-peltier-modules/,1010,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,风扇与鼓风机,https://www.mouser.cn/c/thermal-management/fans-blowers/,21918,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,外壳加热器,https://www.mouser.cn/c/thermal-management/enclosure-heaters/,64,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,再循环冷却器,https://www.mouser.cn/c/thermal-management/recirculating-chillers/,223,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,导热接口产品,https://www.mouser.cn/c/thermal-management/thermal-interface-products/,5076,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,空调,https://www.mouser.cn/c/thermal-management/air-conditioners/,154,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,换热器,https://www.mouser.cn/c/thermal-management/heat-exchangers/,1523,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,热电组件,https://www.mouser.cn/c/thermal-management/thermoelectric-assemblies/,336,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,热敏电阻,https://www.mouser.cn/c/thermal-management/thermistors/,8445,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,液冷连接器和配件,https://www.mouser.cn/c/thermal-management/liquid-cooling-connectors-accessories/,225,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,液冷板、液冷和热管道,https://www.mouser.cn/c/thermal-management/liquid-cold-plates-liquid-cooling-heat-pipes/,1493,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,散热片,https://www.mouser.cn/c/thermal-management/heat-sinks/,113153,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,温度传感器,https://www.mouser.cn/c/thermal-management/temperature-sensors/,6786,False
+热管理产品,https://www.mouser.cn/c/thermal-management/,,,温度保险丝,https://www.mouser.cn/c/thermal-management/thermal-cutoffs/,1565,False
+射频与无线产品,https://www.mouser.cn/c/rf-wireless/,,,NFC/RFID解决方案,https://www.mouser.cn/c/rf-wireless/nfc-rfid-solutions/,1180,False
+射频与无线产品,https://www.mouser.cn/c/rf-wireless/,,,RF 电感器,https://www.mouser.cn/c/rf-wireless/rf-inductors/,54404,False
+射频与无线产品,https://www.mouser.cn/c/rf-wireless/,,,RF 测试设备,https://www.mouser.cn/c/rf-wireless/rf-test-equipment/,171,False
+射频与无线产品,https://www.mouser.cn/c/rf-wireless/,,,RF晶体管,https://www.mouser.cn/c/rf-wireless/rf-transistors/,920,False
+射频与无线产品,https://www.mouser.cn/c/rf-wireless/,,,RF集成电路,https://www.mouser.cn/c/rf-wireless/rf-integrated-circuits/,15079,False
+射频与无线产品,https://www.mouser.cn/c/rf-wireless/,,,天线及配件,https://www.mouser.cn/c/rf-wireless/antennas-accessories/,12699,False
+射频与无线产品,https://www.mouser.cn/c/rf-wireless/,,,无线模块,https://www.mouser.cn/c/rf-wireless/wireless-modules/,5078,False
+射频与无线产品,https://www.mouser.cn/c/rf-wireless/,,,射频/无线开发工具,https://www.mouser.cn/c/rf-wireless/rf-wireless-development-tools/,16304,False
+射频与无线产品,https://www.mouser.cn/c/rf-wireless/,,,射频电阻器,https://www.mouser.cn/c/rf-wireless/rf-resistors/,1398,False
+射频与无线产品,https://www.mouser.cn/c/rf-wireless/,,,射频电容器,https://www.mouser.cn/c/rf-wireless/rf-capacitors/,61700,False
+射频与无线产品,https://www.mouser.cn/c/rf-wireless/,,,射频电缆和连接器,https://www.mouser.cn/c/rf-wireless/rf-cables-connectors/,196526,False
+射频与无线产品,https://www.mouser.cn/c/rf-wireless/,,,射频继电器,https://www.mouser.cn/c/rf-wireless/rf-relays/,1760,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,工程工具,https://www.mouser.cn/c/embedded-solutions/engineering-tools/,83067,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,无线与射频模块,https://www.mouser.cn/c/embedded-solutions/wireless-rf-modules/,16574,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,内存和数据存储器,https://www.mouser.cn/c/embedded-solutions/memory-data-storage/,37527,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,计算,https://www.mouser.cn/c/embedded-solutions/computing/,14788,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,以太网和通信模块,https://www.mouser.cn/c/embedded-solutions/ethernet-communication-modules/,13208,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,电源管理模块,https://www.mouser.cn/c/embedded-solutions/power-management-modules/,1040,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,加速器卡,https://www.mouser.cn/c/embedded-solutions/accelerator-cards/,91,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,传感器模块,https://www.mouser.cn/c/embedded-solutions/sensor-modules/,1568,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,其他模块,https://www.mouser.cn/c/embedded-solutions/other-modules/,228,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,软件,https://www.mouser.cn/c/embedded-solutions/software/,1577,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,视频模块,https://www.mouser.cn/c/embedded-solutions/video-modules/,147,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,显示模块,https://www.mouser.cn/c/embedded-solutions/display-modules/,1012,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,音频模块,https://www.mouser.cn/c/embedded-solutions/audio-modules/,81,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,能量采集模块,https://www.mouser.cn/c/embedded-solutions/energy-harvesting-modules/,27,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,接口模块,https://www.mouser.cn/c/embedded-solutions/interface-modules/,2946,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,数据转换模块,https://www.mouser.cn/c/embedded-solutions/data-conversion-modules/,15,False
+嵌入式解决方案,https://www.mouser.cn/c/embedded-solutions/,,,模块配件,https://www.mouser.cn/c/embedded-solutions/modules-accessories/,1794,False

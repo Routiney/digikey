@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments and browser runtimes
+.venv/
+.ms-playwright/
+
+# Runtime output and browser profiles
+data/
+digikey/data/
+workflow_test/output/
+workflow_test/*.sqlite3
+workflow_test/skipped_categories.csv
+downloads/
+*.log
+*.tmp
+
+# Local credentials / cookies
+cookie.json
+digikey/digikey-cookie.json
+*cookie*.json
+
+# Captured pages and browser asset dumps
+*.html
+*_files/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

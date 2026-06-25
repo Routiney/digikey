@@ -1,0 +1,2343 @@
+{
+  "半导体": {
+    "url": "https://www.mouser.cn/c/semiconductors/",
+    "children": {
+      "无线和射频半导体": {
+        "url": "https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/",
+        "children": [
+          {
+            "name": "PIN 二极管",
+            "url": "https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/pin-diodes/",
+            "product_count": 603,
+            "is_strict_level3": true
+          },
+          {
+            "name": "无线和射频集成电路",
+            "url": "https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/wireless-rf-integrated-circuits/",
+            "product_count": 15607,
+            "is_strict_level3": true
+          },
+          {
+            "name": "射频晶体管",
+            "url": "https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/transistors-rf/",
+            "product_count": 920,
+            "is_strict_level3": true
+          },
+          {
+            "name": "射频循环器",
+            "url": "https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/rf-circulators/",
+            "product_count": 2354,
+            "is_strict_level3": true
+          },
+          {
+            "name": "射频隔离器",
+            "url": "https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/rf-isolators/",
+            "product_count": 1367,
+            "is_strict_level3": true
+          }
+        ]
+      },
+      "分立半导体": {
+        "url": "https://www.mouser.cn/c/semiconductors/discrete-semiconductors/",
+        "children": [
+          {
+            "name": "二极管与整流器",
+            "url": "https://www.mouser.cn/c/semiconductors/discrete-semiconductors/diodes-rectifiers/",
+            "product_count": 177922,
+            "is_strict_level3": true
+          },
+          {
+            "name": "分立元件和电源模块",
+            "url": "https://www.mouser.cn/c/semiconductors/discrete-semiconductors/discrete-power-modules/",
+            "product_count": 5118,
+            "is_strict_level3": true
+          },
+          {
+            "name": "晶体管",
+            "url": "https://www.mouser.cn/c/semiconductors/discrete-semiconductors/transistors/",
+            "product_count": 43613,
+            "is_strict_level3": true
+          },
+          {
+            "name": "晶闸管",
+            "url": "https://www.mouser.cn/c/semiconductors/discrete-semiconductors/thyristors/",
+            "product_count": 7005,
+            "is_strict_level3": true
+          }
+        ]
+      },
+      "存储器 IC": {
+        "url": "https://www.mouser.cn/c/semiconductors/memory-ics/",
+        "children": [
+          {
+            "name": "eMMC",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/emmc/",
+            "product_count": 194,
+            "is_strict_level3": true
+          },
+          {
+            "name": "F-RAM",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/f-ram/",
+            "product_count": 407,
+            "is_strict_level3": true
+          },
+          {
+            "name": "NAND闪存",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/nand-flash/",
+            "product_count": 702,
+            "is_strict_level3": true
+          },
+          {
+            "name": "NOR闪存",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/nor-flash/",
+            "product_count": 6614,
+            "is_strict_level3": true
+          },
+          {
+            "name": "NVRAM",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/nvram/",
+            "product_count": 277,
+            "is_strict_level3": true
+          },
+          {
+            "name": "可擦除可编程ROM",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/eprom/",
+            "product_count": 80,
+            "is_strict_level3": true
+          },
+          {
+            "name": "电可擦除可编程只读存储器",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/eeprom/",
+            "product_count": 5258,
+            "is_strict_level3": true
+          },
+          {
+            "name": "动态随机存取存储器",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/dram/",
+            "product_count": 2860,
+            "is_strict_level3": true
+          },
+          {
+            "name": "托管型NAND",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/managed-nand/",
+            "product_count": 60,
+            "is_strict_level3": true
+          },
+          {
+            "name": "存储器",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/storage/",
+            "product_count": 4857,
+            "is_strict_level3": true
+          },
+          {
+            "name": "存储器 IC 开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/memory-ic-development-tools/",
+            "product_count": 139,
+            "is_strict_level3": true
+          },
+          {
+            "name": "存储器控制器",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/memory-controllers/",
+            "product_count": 32,
+            "is_strict_level3": true
+          },
+          {
+            "name": "存储器模块和存储卡",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/memory-modules-memory-cards/",
+            "product_count": 3411,
+            "is_strict_level3": true
+          },
+          {
+            "name": "先进先出",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/fifo/",
+            "product_count": 139,
+            "is_strict_level3": true
+          },
+          {
+            "name": "多芯片封装",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/multichip-packages/",
+            "product_count": 23,
+            "is_strict_level3": true
+          },
+          {
+            "name": "通用闪存存储器 - UFS",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/universal-flash-storage-ufs/",
+            "product_count": 109,
+            "is_strict_level3": true
+          },
+          {
+            "name": "静态随机存取存储器",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/sram/",
+            "product_count": 11769,
+            "is_strict_level3": true
+          },
+          {
+            "name": "磁阻随机存取存储器 (MRAM)",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/mram/",
+            "product_count": 653,
+            "is_strict_level3": true
+          }
+        ]
+      },
+      "嵌入式处理器和控制器": {
+        "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/",
+        "children": [
+          {
+            "name": "CPLD - 复杂可编程逻辑器件",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/cpld-complex-programmable-logic-devices/",
+            "product_count": 511,
+            "is_strict_level3": true
+          },
+          {
+            "name": "CPU - 中央处理器",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/cpu-central-processing-units/",
+            "product_count": 1103,
+            "is_strict_level3": true
+          },
+          {
+            "name": "EEPLD - 电子擦除可编程逻辑设备",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/eepld-electronically-erasable-programmable-logic-devices/",
+            "product_count": 58,
+            "is_strict_level3": true
+          },
+          {
+            "name": "FPGA - 现场可编程门阵列",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/fpga-field-programmable-gate-array/",
+            "product_count": 12322,
+            "is_strict_level3": true
+          },
+          {
+            "name": "FPGA-配置存储器",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/fpga-configuration-memory/",
+            "product_count": 26,
+            "is_strict_level3": true
+          },
+          {
+            "name": "RF片上系统 - SoC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/rf-system-on-a-chip-soc/",
+            "product_count": 1751,
+            "is_strict_level3": true
+          },
+          {
+            "name": "SPLD - 简单可编程逻辑器件",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/spld-simple-programmable-logic-devices/",
+            "product_count": 80,
+            "is_strict_level3": true
+          },
+          {
+            "name": "片上系统 - SoC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/systems-on-a-chip-soc/",
+            "product_count": 110,
+            "is_strict_level3": true
+          },
+          {
+            "name": "处理器 - 专门应用",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/processors-application-specialized/",
+            "product_count": 809,
+            "is_strict_level3": true
+          },
+          {
+            "name": "微处理器 - MPU",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/microprocessors-mpu/",
+            "product_count": 2157,
+            "is_strict_level3": true
+          },
+          {
+            "name": "微控制器 - MCU",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/microcontrollers-mcu/",
+            "product_count": 52646,
+            "is_strict_level3": true
+          },
+          {
+            "name": "数字信号处理器和控制器 - DSP, DSC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/digital-signal-processors-controllers-dsp-dsc/",
+            "product_count": 3991,
+            "is_strict_level3": true
+          }
+        ]
+      },
+      "集成电路 - IC": {
+        "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/",
+        "children": [
+          {
+            "name": "开关 IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/switch-ics/",
+            "product_count": 9712,
+            "is_strict_level3": true
+          },
+          {
+            "name": "无线和射频集成电路",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/wireless-rf-integrated-circuits/",
+            "product_count": 15607,
+            "is_strict_level3": true
+          },
+          {
+            "name": "计数器 IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/counter-ics/",
+            "product_count": 484,
+            "is_strict_level3": true
+          },
+          {
+            "name": "可编程逻辑 IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/programmable-logic-ics/",
+            "product_count": 12997,
+            "is_strict_level3": true
+          },
+          {
+            "name": "电源管理 IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/power-management-ics/",
+            "product_count": 110957,
+            "is_strict_level3": true
+          },
+          {
+            "name": "有源滤波器",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/active-filter/",
+            "product_count": 438,
+            "is_strict_level3": true
+          },
+          {
+            "name": "存储器 IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/memory-ics/",
+            "product_count": 37366,
+            "is_strict_level3": true
+          },
+          {
+            "name": "光耦合器/光电耦合器",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/optocouplers-photocouplers/",
+            "product_count": 11120,
+            "is_strict_level3": true
+          },
+          {
+            "name": "多媒体 IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/multimedia-ics/",
+            "product_count": 524,
+            "is_strict_level3": true
+          },
+          {
+            "name": "安全IC/认证IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/security-ics-authentication-ics/",
+            "product_count": 445,
+            "is_strict_level3": true
+          },
+          {
+            "name": "均衡器",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/equalizers/",
+            "product_count": 293,
+            "is_strict_level3": true
+          },
+          {
+            "name": "芯片组",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/chipsets/",
+            "product_count": 54,
+            "is_strict_level3": true
+          },
+          {
+            "name": "时钟和计时器IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/clock-timer-ics/",
+            "product_count": 6083,
+            "is_strict_level3": true
+          },
+          {
+            "name": "驱动器IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/driver-ics/",
+            "product_count": 4928,
+            "is_strict_level3": true
+          },
+          {
+            "name": "放大器 IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/amplifier-ics/",
+            "product_count": 21061,
+            "is_strict_level3": true
+          },
+          {
+            "name": "音频 IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/audio-ics/",
+            "product_count": 3187,
+            "is_strict_level3": true
+          },
+          {
+            "name": "通信及网络 IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/communication-networking-ics/",
+            "product_count": 1765,
+            "is_strict_level3": true
+          },
+          {
+            "name": "接口 IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/interface-ics/",
+            "product_count": 17491,
+            "is_strict_level3": true
+          },
+          {
+            "name": "逻辑集成电路",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/logic-ics/",
+            "product_count": 19392,
+            "is_strict_level3": true
+          },
+          {
+            "name": "嵌入式处理器和控制器",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/",
+            "product_count": 75564,
+            "is_strict_level3": true
+          },
+          {
+            "name": "数字电位器 IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/digital-potentiometer-ics/",
+            "product_count": 2064,
+            "is_strict_level3": true
+          },
+          {
+            "name": "数据转换器IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/data-converter-ics/",
+            "product_count": 17955,
+            "is_strict_level3": true
+          }
+        ]
+      },
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "无线和射频半导体",
+            "url": "https://www.mouser.cn/c/semiconductors/wireless-rf-semiconductors/",
+            "product_count": 20851,
+            "is_strict_level3": false
+          },
+          {
+            "name": "分立半导体",
+            "url": "https://www.mouser.cn/c/semiconductors/discrete-semiconductors/",
+            "product_count": 233658,
+            "is_strict_level3": false
+          },
+          {
+            "name": "存储器 IC",
+            "url": "https://www.mouser.cn/c/semiconductors/memory-ics/",
+            "product_count": 37584,
+            "is_strict_level3": false
+          },
+          {
+            "name": "嵌入式处理器和控制器",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/embedded-processors-controllers/",
+            "product_count": 75564,
+            "is_strict_level3": false
+          },
+          {
+            "name": "集成电路 - IC",
+            "url": "https://www.mouser.cn/c/semiconductors/integrated-circuits-ics/",
+            "product_count": 369487,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "LED照明元件": {
+    "url": "https://www.mouser.cn/c/optoelectronics/led-lighting/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "LED - 发光二极管",
+            "url": "https://www.mouser.cn/c/optoelectronics/led-lighting/leds-light-emitting-diodes/",
+            "product_count": 60130,
+            "is_strict_level3": false
+          },
+          {
+            "name": "LED灯泡与模块",
+            "url": "https://www.mouser.cn/c/optoelectronics/led-lighting/led-bulbs-modules/",
+            "product_count": 70925,
+            "is_strict_level3": false
+          },
+          {
+            "name": "LED照明电子器件",
+            "url": "https://www.mouser.cn/c/optoelectronics/led-lighting/led-lighting-electronics/",
+            "product_count": 8306,
+            "is_strict_level3": false
+          },
+          {
+            "name": "LED照明机械器件",
+            "url": "https://www.mouser.cn/c/optoelectronics/led-lighting/led-lighting-mechanical/",
+            "product_count": 739,
+            "is_strict_level3": false
+          },
+          {
+            "name": "LED照明光学器件",
+            "url": "https://www.mouser.cn/c/optoelectronics/led-lighting/led-lighting-optics/",
+            "product_count": 4175,
+            "is_strict_level3": false
+          },
+          {
+            "name": "照明连接器",
+            "url": "https://www.mouser.cn/c/optoelectronics/led-lighting/lighting-connectors/",
+            "product_count": 1598,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "工业自动化": {
+    "url": "https://www.mouser.cn/c/industrial-automation/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "人机界面与工业计算机",
+            "url": "https://www.mouser.cn/c/industrial-automation/hmi-industrial-pcs/",
+            "product_count": 9045,
+            "is_strict_level3": false
+          },
+          {
+            "name": "工具、测试设备与硬件",
+            "url": "https://www.mouser.cn/c/industrial-automation/tools-test-equipment-hardware/",
+            "product_count": 53102,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电机与电机驱动器",
+            "url": "https://www.mouser.cn/c/industrial-automation/motors-motor-drives/",
+            "product_count": 64396,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电线与电缆管理",
+            "url": "https://www.mouser.cn/c/industrial-automation/wire-cable-management/",
+            "product_count": 120337,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电线与线缆组件",
+            "url": "https://www.mouser.cn/c/industrial-automation/wire-cable-assemblies/",
+            "product_count": 631063,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电源产品",
+            "url": "https://www.mouser.cn/c/industrial-automation/power-products/",
+            "product_count": 119891,
+            "is_strict_level3": false
+          },
+          {
+            "name": "机壳产品与机架",
+            "url": "https://www.mouser.cn/c/industrial-automation/enclosures-racks/",
+            "product_count": 37698,
+            "is_strict_level3": false
+          },
+          {
+            "name": "机器人",
+            "url": "https://www.mouser.cn/c/industrial-automation/robotics/",
+            "product_count": 901,
+            "is_strict_level3": false
+          },
+          {
+            "name": "网络与通信产品",
+            "url": "https://www.mouser.cn/c/industrial-automation/network-communications/",
+            "product_count": 25255,
+            "is_strict_level3": false
+          },
+          {
+            "name": "传感器与换能器",
+            "url": "https://www.mouser.cn/c/industrial-automation/sensors-transducers/",
+            "product_count": 276509,
+            "is_strict_level3": false
+          },
+          {
+            "name": "现场I/O",
+            "url": "https://www.mouser.cn/c/industrial-automation/field-i-o/",
+            "product_count": 5850,
+            "is_strict_level3": false
+          },
+          {
+            "name": "按钮开关与机电开关",
+            "url": "https://www.mouser.cn/c/industrial-automation/pushbuttons-electromechanical-switches/",
+            "product_count": 162169,
+            "is_strict_level3": false
+          },
+          {
+            "name": "面板表",
+            "url": "https://www.mouser.cn/c/industrial-automation/panel-meters/",
+            "product_count": 14905,
+            "is_strict_level3": false
+          },
+          {
+            "name": "阀门",
+            "url": "https://www.mouser.cn/c/industrial-automation/valves/",
+            "product_count": 360,
+            "is_strict_level3": false
+          },
+          {
+            "name": "热管理产品",
+            "url": "https://www.mouser.cn/c/industrial-automation/thermal-management-products/",
+            "product_count": 25637,
+            "is_strict_level3": false
+          },
+          {
+            "name": "接线端子与连接器",
+            "url": "https://www.mouser.cn/c/industrial-automation/terminal-blocks-connectors/",
+            "product_count": 90065,
+            "is_strict_level3": false
+          },
+          {
+            "name": "接触器与继电器",
+            "url": "https://www.mouser.cn/c/industrial-automation/contactors-relays/",
+            "product_count": 79170,
+            "is_strict_level3": false
+          },
+          {
+            "name": "控制器",
+            "url": "https://www.mouser.cn/c/industrial-automation/controllers/",
+            "product_count": 10494,
+            "is_strict_level3": false
+          },
+          {
+            "name": "断路器、浪涌保护器与保险丝",
+            "url": "https://www.mouser.cn/c/industrial-automation/circuit-breakers-surge-protectors-fuses/",
+            "product_count": 211680,
+            "is_strict_level3": false
+          },
+          {
+            "name": "照明与指示产品",
+            "url": "https://www.mouser.cn/c/industrial-automation/lighting-indication/",
+            "product_count": 34310,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "工具与耗材": {
+    "url": "https://www.mouser.cn/c/tools-supplies/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "3D打印和配件",
+            "url": "https://www.mouser.cn/c/tools-supplies/3d-printing-accessories/",
+            "product_count": 289,
+            "is_strict_level3": false
+          },
+          {
+            "name": "干擦拭布",
+            "url": "https://www.mouser.cn/c/tools-supplies/dry-wipes/",
+            "product_count": 81,
+            "is_strict_level3": false
+          },
+          {
+            "name": "工具",
+            "url": "https://www.mouser.cn/c/tools-supplies/tools/",
+            "product_count": 93042,
+            "is_strict_level3": false
+          },
+          {
+            "name": "化学物质",
+            "url": "https://www.mouser.cn/c/tools-supplies/chemicals/",
+            "product_count": 3887,
+            "is_strict_level3": false
+          },
+          {
+            "name": "存储箱与外壳",
+            "url": "https://www.mouser.cn/c/tools-supplies/storage-boxes-cases/",
+            "product_count": 577,
+            "is_strict_level3": false
+          },
+          {
+            "name": "防静电控制产品",
+            "url": "https://www.mouser.cn/c/tools-supplies/anti-static-control-products/",
+            "product_count": 4750,
+            "is_strict_level3": false
+          },
+          {
+            "name": "制造商/DIY、教育套件",
+            "url": "https://www.mouser.cn/c/tools-supplies/maker-diy-educational/",
+            "product_count": 393,
+            "is_strict_level3": false
+          },
+          {
+            "name": "刷子",
+            "url": "https://www.mouser.cn/c/tools-supplies/brushes/",
+            "product_count": 277,
+            "is_strict_level3": false
+          },
+          {
+            "name": "标签和工业警告标志",
+            "url": "https://www.mouser.cn/c/tools-supplies/labels-industrial-warning-signs/",
+            "product_count": 3327,
+            "is_strict_level3": false
+          },
+          {
+            "name": "配件",
+            "url": "https://www.mouser.cn/c/tools-supplies/accessories/",
+            "product_count": 3846,
+            "is_strict_level3": false
+          },
+          {
+            "name": "原型产品",
+            "url": "https://www.mouser.cn/c/tools-supplies/prototyping-products/",
+            "product_count": 24515,
+            "is_strict_level3": false
+          },
+          {
+            "name": "胶带",
+            "url": "https://www.mouser.cn/c/tools-supplies/adhesive-tapes/",
+            "product_count": 4723,
+            "is_strict_level3": false
+          },
+          {
+            "name": "预饱和擦拭布",
+            "url": "https://www.mouser.cn/c/tools-supplies/pre-saturated-wipes/",
+            "product_count": 33,
+            "is_strict_level3": false
+          },
+          {
+            "name": "焊接",
+            "url": "https://www.mouser.cn/c/tools-supplies/soldering/",
+            "product_count": 5497,
+            "is_strict_level3": false
+          },
+          {
+            "name": "液体分配器和瓶子",
+            "url": "https://www.mouser.cn/c/tools-supplies/liquid-dispensers-bottles/",
+            "product_count": 1164,
+            "is_strict_level3": false
+          },
+          {
+            "name": "棉签",
+            "url": "https://www.mouser.cn/c/tools-supplies/swabs/",
+            "product_count": 97,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "工程技术开发工具": {
+    "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "LED 照明开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/led-lighting-development-tools/",
+            "product_count": 1072,
+            "is_strict_level3": false
+          },
+          {
+            "name": "开发软件",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/development-software/",
+            "product_count": 2023,
+            "is_strict_level3": false
+          },
+          {
+            "name": "可编程逻辑 IC 开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/programmable-logic-ic-development-tools/",
+            "product_count": 640,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电源管理IC开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/power-management-ic-development-tools/",
+            "product_count": 11373,
+            "is_strict_level3": false
+          },
+          {
+            "name": "存储器 IC 开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/memory-ic-development-tools/",
+            "product_count": 139,
+            "is_strict_level3": false
+          },
+          {
+            "name": "光电开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/optoelectronic-development-tools/",
+            "product_count": 2569,
+            "is_strict_level3": false
+          },
+          {
+            "name": "光纤开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/fiber-optic-development-tools/",
+            "product_count": 47,
+            "is_strict_level3": false
+          },
+          {
+            "name": "传感器开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/sensor-development-tools/",
+            "product_count": 3624,
+            "is_strict_level3": false
+          },
+          {
+            "name": "各种套件",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/assortment-kits/",
+            "product_count": 5306,
+            "is_strict_level3": false
+          },
+          {
+            "name": "安全/认证开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/security-authentication-development-tools/",
+            "product_count": 102,
+            "is_strict_level3": false
+          },
+          {
+            "name": "显示开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/display-development-tools/",
+            "product_count": 936,
+            "is_strict_level3": false
+          },
+          {
+            "name": "射频/无线开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/rf-wireless-development-tools/",
+            "product_count": 16695,
+            "is_strict_level3": false
+          },
+          {
+            "name": "通信开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/communication-development-tools/",
+            "product_count": 17382,
+            "is_strict_level3": false
+          },
+          {
+            "name": "嵌入式工具与配件",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/embedded-tools-accessories/",
+            "product_count": 4134,
+            "is_strict_level3": false
+          },
+          {
+            "name": "嵌入式处理器开发套件",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/embedded-processor-development-kits/",
+            "product_count": 3399,
+            "is_strict_level3": false
+          },
+          {
+            "name": "模拟与数字IC开发工具",
+            "url": "https://www.mouser.cn/c/semiconductors/engineering-development-tools/analog-digital-ic-development-tools/",
+            "product_count": 19660,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "无源元件": {
+    "url": "https://www.mouser.cn/c/passive-components/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "EMI 滤波器 / EMI 抑制",
+            "url": "https://www.mouser.cn/c/passive-components/emi-filters-emi-suppression/",
+            "product_count": 45606,
+            "is_strict_level3": false
+          },
+          {
+            "name": "天线",
+            "url": "https://www.mouser.cn/c/passive-components/antennas/",
+            "product_count": 11496,
+            "is_strict_level3": false
+          },
+          {
+            "name": "天线配件",
+            "url": "https://www.mouser.cn/c/passive-components/antenna-accessories/",
+            "product_count": 885,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电位器、微调器和变阻器",
+            "url": "https://www.mouser.cn/c/passive-components/potentiometers-trimmers-rheostats/",
+            "product_count": 46538,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电阻器",
+            "url": "https://www.mouser.cn/c/passive-components/resistors/",
+            "product_count": 2362867,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电容器",
+            "url": "https://www.mouser.cn/c/passive-components/capacitors/",
+            "product_count": 1755348,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电感器、扼流圈与线圈",
+            "url": "https://www.mouser.cn/c/passive-components/inductors-chokes-coils/",
+            "product_count": 128830,
+            "is_strict_level3": false
+          },
+          {
+            "name": "压敏电阻",
+            "url": "https://www.mouser.cn/c/passive-components/varistors/",
+            "product_count": 20931,
+            "is_strict_level3": false
+          },
+          {
+            "name": "信号调节",
+            "url": "https://www.mouser.cn/c/passive-components/signal-conditioning/",
+            "product_count": 10169,
+            "is_strict_level3": false
+          },
+          {
+            "name": "音频变压器/信号变压器",
+            "url": "https://www.mouser.cn/c/passive-components/audio-transformers-signal-transformers/",
+            "product_count": 4559,
+            "is_strict_level3": false
+          },
+          {
+            "name": "热敏电阻 - NTC",
+            "url": "https://www.mouser.cn/c/passive-components/thermistors-ntc/",
+            "product_count": 8445,
+            "is_strict_level3": false
+          },
+          {
+            "name": "热敏电阻 - PTC",
+            "url": "https://www.mouser.cn/c/passive-components/thermistors-ptc/",
+            "product_count": 1049,
+            "is_strict_level3": false
+          },
+          {
+            "name": "铁氧体",
+            "url": "https://www.mouser.cn/c/passive-components/ferrites/",
+            "product_count": 10827,
+            "is_strict_level3": false
+          },
+          {
+            "name": "编码器",
+            "url": "https://www.mouser.cn/c/passive-components/encoders/",
+            "product_count": 7567,
+            "is_strict_level3": false
+          },
+          {
+            "name": "频率控制器和定时装置",
+            "url": "https://www.mouser.cn/c/passive-components/frequency-control-timing-devices/",
+            "product_count": 245013,
+            "is_strict_level3": false
+          },
+          {
+            "name": "滤波器",
+            "url": "https://www.mouser.cn/c/passive-components/filters/",
+            "product_count": 69138,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "电线与电缆": {
+    "url": "https://www.mouser.cn/c/wire-cable/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "FFC/FPC跳线电缆",
+            "url": "https://www.mouser.cn/c/wire-cable/ffc-fpc-jumper-cables/",
+            "product_count": 17370,
+            "is_strict_level3": false
+          },
+          {
+            "name": "太阳能电缆",
+            "url": "https://www.mouser.cn/c/wire-cable/solar-cable/",
+            "product_count": 35,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电线与电缆管理",
+            "url": "https://www.mouser.cn/c/wire-cable/wire-cable-management/",
+            "product_count": 106407,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电缆组件",
+            "url": "https://www.mouser.cn/c/wire-cable/cable-assemblies/",
+            "product_count": 565427,
+            "is_strict_level3": false
+          },
+          {
+            "name": "汇流排",
+            "url": "https://www.mouser.cn/c/wire-cable/bus-bar-wire/",
+            "product_count": 26,
+            "is_strict_level3": false
+          },
+          {
+            "name": "光纤",
+            "url": "https://www.mouser.cn/c/wire-cable/fiber-optic/",
+            "product_count": 50408,
+            "is_strict_level3": false
+          },
+          {
+            "name": "光纤线缆",
+            "url": "https://www.mouser.cn/c/wire-cable/fiber-optic-cables/",
+            "product_count": 4364,
+            "is_strict_level3": false
+          },
+          {
+            "name": "同轴电缆",
+            "url": "https://www.mouser.cn/c/wire-cable/coaxial-cables/",
+            "product_count": 2744,
+            "is_strict_level3": false
+          },
+          {
+            "name": "多芯电缆",
+            "url": "https://www.mouser.cn/c/wire-cable/multi-conductor-cables/",
+            "product_count": 25303,
+            "is_strict_level3": false
+          },
+          {
+            "name": "连接线",
+            "url": "https://www.mouser.cn/c/wire-cable/hook-up-wire/",
+            "product_count": 11784,
+            "is_strict_level3": false
+          },
+          {
+            "name": "测试导线",
+            "url": "https://www.mouser.cn/c/wire-cable/test-lead-wire/",
+            "product_count": 116,
+            "is_strict_level3": false
+          },
+          {
+            "name": "扁平电缆",
+            "url": "https://www.mouser.cn/c/wire-cable/flat-cables/",
+            "product_count": 5139,
+            "is_strict_level3": false
+          },
+          {
+            "name": "绕线",
+            "url": "https://www.mouser.cn/c/wire-cable/wire-wrap-wire/",
+            "product_count": 35,
+            "is_strict_level3": false
+          },
+          {
+            "name": "接地线和接地编织带",
+            "url": "https://www.mouser.cn/c/wire-cable/ground-wire-ground-braid/",
+            "product_count": 448,
+            "is_strict_level3": false
+          },
+          {
+            "name": "磁性电线",
+            "url": "https://www.mouser.cn/c/wire-cable/magnet-wire/",
+            "product_count": 23,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "电路保护": {
+    "url": "https://www.mouser.cn/c/circuit-protection/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "ESD保护二极管/TVS二极管",
+            "url": "https://www.mouser.cn/c/circuit-protection/esd-protection-diodes-tvs-diodes/",
+            "product_count": 77825,
+            "is_strict_level3": false
+          },
+          {
+            "name": "LED保护设备",
+            "url": "https://www.mouser.cn/c/circuit-protection/led-protection-devices/",
+            "product_count": 193,
+            "is_strict_level3": false
+          },
+          {
+            "name": "气体放电管 - GDT /气体等离子体避雷器",
+            "url": "https://www.mouser.cn/c/circuit-protection/gas-discharge-tubes-gdts-gas-plasma-arrestors/",
+            "product_count": 3158,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电路保护套件",
+            "url": "https://www.mouser.cn/c/circuit-protection/circuit-protection-kits/",
+            "product_count": 437,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电源排插",
+            "url": "https://www.mouser.cn/c/circuit-protection/power-outlet-strips/",
+            "product_count": 4615,
+            "is_strict_level3": false
+          },
+          {
+            "name": "仪表插座",
+            "url": "https://www.mouser.cn/c/circuit-protection/meter-sockets/",
+            "product_count": 439,
+            "is_strict_level3": false
+          },
+          {
+            "name": "压敏电阻",
+            "url": "https://www.mouser.cn/c/circuit-protection/varistors/",
+            "product_count": 20931,
+            "is_strict_level3": false
+          },
+          {
+            "name": "自恢复保险丝—PPTC",
+            "url": "https://www.mouser.cn/c/circuit-protection/resettable-fuses-pptc/",
+            "product_count": 3122,
+            "is_strict_level3": false
+          },
+          {
+            "name": "保险丝",
+            "url": "https://www.mouser.cn/c/circuit-protection/fuses/",
+            "product_count": 48396,
+            "is_strict_level3": false
+          },
+          {
+            "name": "保险丝座",
+            "url": "https://www.mouser.cn/c/circuit-protection/fuse-holders/",
+            "product_count": 8061,
+            "is_strict_level3": false
+          },
+          {
+            "name": "热敏电阻",
+            "url": "https://www.mouser.cn/c/circuit-protection/thermistors/",
+            "product_count": 13482,
+            "is_strict_level3": false
+          },
+          {
+            "name": "配电盘和负载中心",
+            "url": "https://www.mouser.cn/c/circuit-protection/panelboards-load-centers/",
+            "product_count": 2313,
+            "is_strict_level3": false
+          },
+          {
+            "name": "配电盘和负载中心配件",
+            "url": "https://www.mouser.cn/c/circuit-protection/panelboards-load-centers-accessories/",
+            "product_count": 1050,
+            "is_strict_level3": false
+          },
+          {
+            "name": "浪涌保护器件 - SPD",
+            "url": "https://www.mouser.cn/c/circuit-protection/surge-protective-devices-spd/",
+            "product_count": 13344,
+            "is_strict_level3": false
+          },
+          {
+            "name": "断路器与附件",
+            "url": "https://www.mouser.cn/c/circuit-protection/circuit-breakers-accessories/",
+            "product_count": 165232,
+            "is_strict_level3": false
+          },
+          {
+            "name": "晶闸管",
+            "url": "https://www.mouser.cn/c/circuit-protection/thyristors/",
+            "product_count": 6664,
+            "is_strict_level3": false
+          },
+          {
+            "name": "温度保险丝",
+            "url": "https://www.mouser.cn/c/circuit-protection/thermal-cutoffs/",
+            "product_count": 1565,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "电源": {
+    "url": "https://www.mouser.cn/c/power/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "DC/DC转换器",
+            "url": "https://www.mouser.cn/c/power/dc-dc-converters/",
+            "product_count": 60210,
+            "is_strict_level3": false
+          },
+          {
+            "name": "太阳能板和太阳能电池",
+            "url": "https://www.mouser.cn/c/power/solar-panels-solar-cells/",
+            "product_count": 134,
+            "is_strict_level3": false
+          },
+          {
+            "name": "冗余模块",
+            "url": "https://www.mouser.cn/c/power/redundancy-modules/",
+            "product_count": 95,
+            "is_strict_level3": false
+          },
+          {
+            "name": "功率调节",
+            "url": "https://www.mouser.cn/c/power/power-condition/",
+            "product_count": 18138,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电动汽车",
+            "url": "https://www.mouser.cn/c/power/e-mobility/",
+            "product_count": 3123,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电池",
+            "url": "https://www.mouser.cn/c/power/batteries/",
+            "product_count": 2613,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电池充电器",
+            "url": "https://www.mouser.cn/c/power/battery-chargers/",
+            "product_count": 577,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电池座、卡扣和接头",
+            "url": "https://www.mouser.cn/c/power/battery-holders-clips-contacts/",
+            "product_count": 2032,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电源",
+            "url": "https://www.mouser.cn/c/power/power-supplies/",
+            "product_count": 101560,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电源管理 IC",
+            "url": "https://www.mouser.cn/c/power/power-management-ics/",
+            "product_count": 106276,
+            "is_strict_level3": false
+          },
+          {
+            "name": "交流电源线",
+            "url": "https://www.mouser.cn/c/power/ac-power-cords/",
+            "product_count": 4497,
+            "is_strict_level3": false
+          },
+          {
+            "name": "交流电源插头和插座",
+            "url": "https://www.mouser.cn/c/power/ac-power-plugs-receptacles/",
+            "product_count": 2873,
+            "is_strict_level3": false
+          },
+          {
+            "name": "交流电源输入模块",
+            "url": "https://www.mouser.cn/c/power/ac-power-entry-modules/",
+            "product_count": 6280,
+            "is_strict_level3": false
+          },
+          {
+            "name": "直流电源连接器",
+            "url": "https://www.mouser.cn/c/power/dc-power-connectors/",
+            "product_count": 1231,
+            "is_strict_level3": false
+          },
+          {
+            "name": "直流电源线",
+            "url": "https://www.mouser.cn/c/power/dc-power-cords/",
+            "product_count": 1026,
+            "is_strict_level3": false
+          },
+          {
+            "name": "变压器",
+            "url": "https://www.mouser.cn/c/power/transformers/",
+            "product_count": 22248,
+            "is_strict_level3": false
+          },
+          {
+            "name": "逆变器",
+            "url": "https://www.mouser.cn/c/power/power-inverters/",
+            "product_count": 484,
+            "is_strict_level3": false
+          },
+          {
+            "name": "超级电容器",
+            "url": "https://www.mouser.cn/c/power/supercapacitors/",
+            "product_count": 1426,
+            "is_strict_level3": false
+          },
+          {
+            "name": "缓冲器模块",
+            "url": "https://www.mouser.cn/c/power/buffer-modules/",
+            "product_count": 34,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "机电产品": {
+    "url": "https://www.mouser.cn/c/electromechanical/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "开关",
+            "url": "https://www.mouser.cn/c/electromechanical/switches/",
+            "product_count": 291284,
+            "is_strict_level3": false
+          },
+          {
+            "name": "打印机",
+            "url": "https://www.mouser.cn/c/electromechanical/printers/",
+            "product_count": 2412,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电机与驱动器",
+            "url": "https://www.mouser.cn/c/electromechanical/motors-drives/",
+            "product_count": 63768,
+            "is_strict_level3": false
+          },
+          {
+            "name": "音频设备",
+            "url": "https://www.mouser.cn/c/electromechanical/audio-devices/",
+            "product_count": 7853,
+            "is_strict_level3": false
+          },
+          {
+            "name": "继电器、接触器和螺线管",
+            "url": "https://www.mouser.cn/c/electromechanical/relays-contactors-solenoids/",
+            "product_count": 101367,
+            "is_strict_level3": false
+          },
+          {
+            "name": "旋钮和转盘",
+            "url": "https://www.mouser.cn/c/electromechanical/knobs-dials/",
+            "product_count": 2843,
+            "is_strict_level3": false
+          },
+          {
+            "name": "断路器",
+            "url": "https://www.mouser.cn/c/electromechanical/circuit-breakers/",
+            "product_count": 151916,
+            "is_strict_level3": false
+          },
+          {
+            "name": "硬件",
+            "url": "https://www.mouser.cn/c/electromechanical/hardware/",
+            "product_count": 152346,
+            "is_strict_level3": false
+          },
+          {
+            "name": "编码器",
+            "url": "https://www.mouser.cn/c/electromechanical/encoders/",
+            "product_count": 7567,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "机壳产品": {
+    "url": "https://www.mouser.cn/c/enclosures/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "DIN导轨式机壳产品",
+            "url": "https://www.mouser.cn/c/enclosures/din-rail-mount-enclosures/",
+            "product_count": 1942,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电气外壳配件",
+            "url": "https://www.mouser.cn/c/enclosures/electrical-enclosure-accessories/",
+            "product_count": 7224,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电池盒",
+            "url": "https://www.mouser.cn/c/enclosures/battery-enclosures/",
+            "product_count": 251,
+            "is_strict_level3": false
+          },
+          {
+            "name": "台式与机架式面板机壳产品",
+            "url": "https://www.mouser.cn/c/enclosures/desktop-rack-mount-panel-enclosures/",
+            "product_count": 336,
+            "is_strict_level3": false
+          },
+          {
+            "name": "存储箱与外壳",
+            "url": "https://www.mouser.cn/c/enclosures/storage-boxes-cases/",
+            "product_count": 577,
+            "is_strict_level3": false
+          },
+          {
+            "name": "单板计算机外壳",
+            "url": "https://www.mouser.cn/c/enclosures/enclosures-for-single-board-computing/",
+            "product_count": 255,
+            "is_strict_level3": false
+          },
+          {
+            "name": "按钮机壳产品",
+            "url": "https://www.mouser.cn/c/enclosures/pushbutton-enclosures/",
+            "product_count": 489,
+            "is_strict_level3": false
+          },
+          {
+            "name": "独立式面板机壳产品",
+            "url": "https://www.mouser.cn/c/enclosures/freestanding-panel-enclosures/",
+            "product_count": 349,
+            "is_strict_level3": false
+          },
+          {
+            "name": "架类及柜类产品",
+            "url": "https://www.mouser.cn/c/enclosures/racks-cabinets/",
+            "product_count": 15420,
+            "is_strict_level3": false
+          },
+          {
+            "name": "接头盒",
+            "url": "https://www.mouser.cn/c/enclosures/splice-enclosures/",
+            "product_count": 50,
+            "is_strict_level3": false
+          },
+          {
+            "name": "接线盒",
+            "url": "https://www.mouser.cn/c/enclosures/junction-boxes/",
+            "product_count": 3065,
+            "is_strict_level3": false
+          },
+          {
+            "name": "落地式面板机壳产品",
+            "url": "https://www.mouser.cn/c/enclosures/floor-mount-panel-enclosures/",
+            "product_count": 184,
+            "is_strict_level3": false
+          },
+          {
+            "name": "罩类、盒类及壳类产品",
+            "url": "https://www.mouser.cn/c/enclosures/enclosures-boxes-cases/",
+            "product_count": 8972,
+            "is_strict_level3": false
+          },
+          {
+            "name": "微型机壳 - 工业级",
+            "url": "https://www.mouser.cn/c/enclosures/miniature-cases-industrial/",
+            "product_count": 3539,
+            "is_strict_level3": false
+          },
+          {
+            "name": "操作员控制台机壳产品",
+            "url": "https://www.mouser.cn/c/enclosures/operator-console-enclosures/",
+            "product_count": 320,
+            "is_strict_level3": false
+          },
+          {
+            "name": "壁挂式面板机壳产品",
+            "url": "https://www.mouser.cn/c/enclosures/wall-mount-panel-enclosures/",
+            "product_count": 4665,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "光电子产品": {
+    "url": "https://www.mouser.cn/c/optoelectronics/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "LED",
+            "url": "https://www.mouser.cn/c/optoelectronics/leds/",
+            "product_count": 60130,
+            "is_strict_level3": false
+          },
+          {
+            "name": "LED指示元件",
+            "url": "https://www.mouser.cn/c/optoelectronics/led-indication/",
+            "product_count": 128743,
+            "is_strict_level3": false
+          },
+          {
+            "name": "LED照明元件",
+            "url": "https://www.mouser.cn/c/optoelectronics/led-lighting/",
+            "product_count": 145873,
+            "is_strict_level3": false
+          },
+          {
+            "name": "光纤",
+            "url": "https://www.mouser.cn/c/optoelectronics/fiber-optics/",
+            "product_count": 70526,
+            "is_strict_level3": false
+          },
+          {
+            "name": "光学开关",
+            "url": "https://www.mouser.cn/c/optoelectronics/optical-switches/",
+            "product_count": 1182,
+            "is_strict_level3": false
+          },
+          {
+            "name": "光学探测器和传感器",
+            "url": "https://www.mouser.cn/c/optoelectronics/optical-detectors-sensors/",
+            "product_count": 11612,
+            "is_strict_level3": false
+          },
+          {
+            "name": "光耦合器/光电耦合器",
+            "url": "https://www.mouser.cn/c/optoelectronics/optocouplers-photocouplers/",
+            "product_count": 18864,
+            "is_strict_level3": false
+          },
+          {
+            "name": "灯具、灯座及配件",
+            "url": "https://www.mouser.cn/c/optoelectronics/lamps-holders-accessories/",
+            "product_count": 2661,
+            "is_strict_level3": false
+          },
+          {
+            "name": "红外通信",
+            "url": "https://www.mouser.cn/c/optoelectronics/infrared-communications/",
+            "product_count": 2383,
+            "is_strict_level3": false
+          },
+          {
+            "name": "驱动器",
+            "url": "https://www.mouser.cn/c/optoelectronics/drivers/",
+            "product_count": 4928,
+            "is_strict_level3": false
+          },
+          {
+            "name": "相机和配件",
+            "url": "https://www.mouser.cn/c/optoelectronics/cameras-accessories/",
+            "product_count": 2632,
+            "is_strict_level3": false
+          },
+          {
+            "name": "背光元器件",
+            "url": "https://www.mouser.cn/c/optoelectronics/backlighting-components/",
+            "product_count": 106,
+            "is_strict_level3": false
+          },
+          {
+            "name": "显示器",
+            "url": "https://www.mouser.cn/c/optoelectronics/displays/",
+            "product_count": 8113,
+            "is_strict_level3": false
+          },
+          {
+            "name": "激光",
+            "url": "https://www.mouser.cn/c/optoelectronics/lasers/",
+            "product_count": 262,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "传感器": {
+    "url": "https://www.mouser.cn/c/sensors/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "力传感器与测压元件",
+            "url": "https://www.mouser.cn/c/sensors/force-sensors-load-cells/",
+            "product_count": 2373,
+            "is_strict_level3": false
+          },
+          {
+            "name": "工业力传感器与称重传感器",
+            "url": "https://www.mouser.cn/c/sensors/force-sensors-load-cells-industrial/",
+            "product_count": 1668,
+            "is_strict_level3": false
+          },
+          {
+            "name": "工业接近传感器",
+            "url": "https://www.mouser.cn/c/sensors/proximity-sensors-industrial/",
+            "product_count": 11525,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电流传感器",
+            "url": "https://www.mouser.cn/c/sensors/current-sensors/",
+            "product_count": 4740,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电容触摸传感器",
+            "url": "https://www.mouser.cn/c/sensors/capacitive-touch-sensors/",
+            "product_count": 258,
+            "is_strict_level3": false
+          },
+          {
+            "name": "生物计量传感器",
+            "url": "https://www.mouser.cn/c/sensors/biometric-sensors/",
+            "product_count": 50,
+            "is_strict_level3": false
+          },
+          {
+            "name": "压力传感器",
+            "url": "https://www.mouser.cn/c/sensors/pressure-sensors/",
+            "product_count": 229688,
+            "is_strict_level3": false
+          },
+          {
+            "name": "光学传感器",
+            "url": "https://www.mouser.cn/c/sensors/optical-sensors/",
+            "product_count": 20532,
+            "is_strict_level3": false
+          },
+          {
+            "name": "传感器开发工具",
+            "url": "https://www.mouser.cn/c/sensors/sensor-development-tools/",
+            "product_count": 3624,
+            "is_strict_level3": false
+          },
+          {
+            "name": "传感器硬件与配件",
+            "url": "https://www.mouser.cn/c/sensors/sensor-hardware-accessories/",
+            "product_count": 4194,
+            "is_strict_level3": false
+          },
+          {
+            "name": "运动与定位传感器",
+            "url": "https://www.mouser.cn/c/sensors/motion-position-sensors/",
+            "product_count": 10407,
+            "is_strict_level3": false
+          },
+          {
+            "name": "近程传感器",
+            "url": "https://www.mouser.cn/c/sensors/proximity-sensors/",
+            "product_count": 13334,
+            "is_strict_level3": false
+          },
+          {
+            "name": "条形码阅读器",
+            "url": "https://www.mouser.cn/c/sensors/barcode-readers/",
+            "product_count": 922,
+            "is_strict_level3": false
+          },
+          {
+            "name": "环境传感器",
+            "url": "https://www.mouser.cn/c/sensors/environmental-sensors/",
+            "product_count": 1464,
+            "is_strict_level3": false
+          },
+          {
+            "name": "视觉传感器",
+            "url": "https://www.mouser.cn/c/sensors/vision-sensors/",
+            "product_count": 1066,
+            "is_strict_level3": false
+          },
+          {
+            "name": "线性位移传感器",
+            "url": "https://www.mouser.cn/c/sensors/linear-displacement-sensors/",
+            "product_count": 1532,
+            "is_strict_level3": false
+          },
+          {
+            "name": "音频传感器",
+            "url": "https://www.mouser.cn/c/sensors/audio-sensors/",
+            "product_count": 748,
+            "is_strict_level3": false
+          },
+          {
+            "name": "流量传感器",
+            "url": "https://www.mouser.cn/c/sensors/flow-sensors/",
+            "product_count": 394,
+            "is_strict_level3": false
+          },
+          {
+            "name": "流量传感器 - 工业用",
+            "url": "https://www.mouser.cn/c/sensors/flow-sensors-industrial/",
+            "product_count": 81,
+            "is_strict_level3": false
+          },
+          {
+            "name": "液位传感器",
+            "url": "https://www.mouser.cn/c/sensors/level-sensors/",
+            "product_count": 1064,
+            "is_strict_level3": false
+          },
+          {
+            "name": "温度传感器",
+            "url": "https://www.mouser.cn/c/sensors/temperature-sensors/",
+            "product_count": 15231,
+            "is_strict_level3": false
+          },
+          {
+            "name": "编码器",
+            "url": "https://www.mouser.cn/c/sensors/encoders/",
+            "product_count": 7567,
+            "is_strict_level3": false
+          },
+          {
+            "name": "磁性传感器",
+            "url": "https://www.mouser.cn/c/sensors/magnetic-sensors/",
+            "product_count": 4265,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "连接器": {
+    "url": "https://www.mouser.cn/c/connectors/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "D-Sub连接器",
+            "url": "https://www.mouser.cn/c/connectors/d-sub-connectors/",
+            "product_count": 227357,
+            "is_strict_level3": false
+          },
+          {
+            "name": "FFC/FPC",
+            "url": "https://www.mouser.cn/c/connectors/ffc-fpc/",
+            "product_count": 27866,
+            "is_strict_level3": false
+          },
+          {
+            "name": "I/O 连接器",
+            "url": "https://www.mouser.cn/c/connectors/i-o-connectors/",
+            "product_count": 4532,
+            "is_strict_level3": false
+          },
+          {
+            "name": "IC 与器件插座",
+            "url": "https://www.mouser.cn/c/connectors/ic-component-sockets/",
+            "product_count": 36586,
+            "is_strict_level3": false
+          },
+          {
+            "name": "IEEE 1394连接器",
+            "url": "https://www.mouser.cn/c/connectors/ieee-1394-connectors/",
+            "product_count": 45,
+            "is_strict_level3": false
+          },
+          {
+            "name": "USB连接器",
+            "url": "https://www.mouser.cn/c/connectors/usb-connectors/",
+            "product_count": 3571,
+            "is_strict_level3": false
+          },
+          {
+            "name": "太阳能连接器/光伏连接器",
+            "url": "https://www.mouser.cn/c/connectors/solar-connectors-photovoltaic-connectors/",
+            "product_count": 472,
+            "is_strict_level3": false
+          },
+          {
+            "name": "未分类连接器",
+            "url": "https://www.mouser.cn/c/connectors/unspecified-connectors/",
+            "product_count": 538,
+            "is_strict_level3": false
+          },
+          {
+            "name": "卡缘连接器",
+            "url": "https://www.mouser.cn/c/connectors/card-edge-connectors/",
+            "product_count": 455109,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电动汽车连接器",
+            "url": "https://www.mouser.cn/c/connectors/ev-connectors/",
+            "product_count": 2312,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电线与电缆",
+            "url": "https://www.mouser.cn/c/connectors/wire-cable/",
+            "product_count": 753758,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电缆组件",
+            "url": "https://www.mouser.cn/c/connectors/cable-assemblies/",
+            "product_count": 566034,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电源连接器",
+            "url": "https://www.mouser.cn/c/connectors/power-connectors/",
+            "product_count": 66138,
+            "is_strict_level3": false
+          },
+          {
+            "name": "存储器连接器",
+            "url": "https://www.mouser.cn/c/connectors/memory-connectors/",
+            "product_count": 1364,
+            "is_strict_level3": false
+          },
+          {
+            "name": "光纤军用规格连接器",
+            "url": "https://www.mouser.cn/c/connectors/fiber-optic-mil-spec-connectors/",
+            "product_count": 380,
+            "is_strict_level3": false
+          },
+          {
+            "name": "光纤连接器",
+            "url": "https://www.mouser.cn/c/connectors/fiber-optic-connectors/",
+            "product_count": 12008,
+            "is_strict_level3": false
+          },
+          {
+            "name": "军用规格/军用类型",
+            "url": "https://www.mouser.cn/c/connectors/mil-spec-mil-type/",
+            "product_count": 1639258,
+            "is_strict_level3": false
+          },
+          {
+            "name": "汽车连接器",
+            "url": "https://www.mouser.cn/c/connectors/automotive-connectors/",
+            "product_count": 36685,
+            "is_strict_level3": false
+          },
+          {
+            "name": "板对板与夹层连接器",
+            "url": "https://www.mouser.cn/c/connectors/board-to-board-mezzanine-connectors/",
+            "product_count": 153986,
+            "is_strict_level3": false
+          },
+          {
+            "name": "背板连接器",
+            "url": "https://www.mouser.cn/c/connectors/backplane-connectors/",
+            "product_count": 27835,
+            "is_strict_level3": false
+          },
+          {
+            "name": "音频与视频连接器",
+            "url": "https://www.mouser.cn/c/connectors/audio-video-connectors/",
+            "product_count": 9539,
+            "is_strict_level3": false
+          },
+          {
+            "name": "圆形连接器",
+            "url": "https://www.mouser.cn/c/connectors/circular-connectors/",
+            "product_count": 1728401,
+            "is_strict_level3": false
+          },
+          {
+            "name": "射频互连",
+            "url": "https://www.mouser.cn/c/connectors/rf-interconnects/",
+            "product_count": 189804,
+            "is_strict_level3": false
+          },
+          {
+            "name": "接线系统",
+            "url": "https://www.mouser.cn/c/connectors/junction-systems/",
+            "product_count": 1727,
+            "is_strict_level3": false
+          },
+          {
+            "name": "接线端子",
+            "url": "https://www.mouser.cn/c/connectors/terminal-blocks/",
+            "product_count": 119898,
+            "is_strict_level3": false
+          },
+          {
+            "name": "集管和线壳",
+            "url": "https://www.mouser.cn/c/connectors/headers-wire-housings/",
+            "product_count": 360867,
+            "is_strict_level3": false
+          },
+          {
+            "name": "照明连接器",
+            "url": "https://www.mouser.cn/c/connectors/lighting-connectors/",
+            "product_count": 1598,
+            "is_strict_level3": false
+          },
+          {
+            "name": "触点探头",
+            "url": "https://www.mouser.cn/c/connectors/contact-probes/",
+            "product_count": 2015,
+            "is_strict_level3": false
+          },
+          {
+            "name": "数据总线元器件",
+            "url": "https://www.mouser.cn/c/connectors/data-bus-components/",
+            "product_count": 621,
+            "is_strict_level3": false
+          },
+          {
+            "name": "模块式连接器/以太网连接器",
+            "url": "https://www.mouser.cn/c/connectors/modular-connectors-ethernet-connectors/",
+            "product_count": 14970,
+            "is_strict_level3": false
+          },
+          {
+            "name": "管脚和插座连接器",
+            "url": "https://www.mouser.cn/c/connectors/pin-socket-connectors/",
+            "product_count": 7177,
+            "is_strict_level3": false
+          },
+          {
+            "name": "端子",
+            "url": "https://www.mouser.cn/c/connectors/terminals/",
+            "product_count": 34325,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "测试与测量": {
+    "url": "https://www.mouser.cn/c/test-measurement/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "LAN/电信/电缆测试",
+            "url": "https://www.mouser.cn/c/test-measurement/lan-telecom-cable-testing/",
+            "product_count": 279,
+            "is_strict_level3": false
+          },
+          {
+            "name": "RF 测试设备",
+            "url": "https://www.mouser.cn/c/test-measurement/rf-test-equipment/",
+            "product_count": 171,
+            "is_strict_level3": false
+          },
+          {
+            "name": "RF测试电缆",
+            "url": "https://www.mouser.cn/c/test-measurement/rf-test-cables/",
+            "product_count": 532,
+            "is_strict_level3": false
+          },
+          {
+            "name": "十进盒",
+            "url": "https://www.mouser.cn/c/test-measurement/decade-boxes/",
+            "product_count": 28,
+            "is_strict_level3": false
+          },
+          {
+            "name": "万用表与电压表",
+            "url": "https://www.mouser.cn/c/test-measurement/multimeters-voltmeters/",
+            "product_count": 560,
+            "is_strict_level3": false
+          },
+          {
+            "name": "元件测试仪",
+            "url": "https://www.mouser.cn/c/test-measurement/component-testers/",
+            "product_count": 125,
+            "is_strict_level3": false
+          },
+          {
+            "name": "分析仪",
+            "url": "https://www.mouser.cn/c/test-measurement/analyzers/",
+            "product_count": 222,
+            "is_strict_level3": false
+          },
+          {
+            "name": "示波器",
+            "url": "https://www.mouser.cn/c/test-measurement/oscilloscopes/",
+            "product_count": 726,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电池测试机",
+            "url": "https://www.mouser.cn/c/test-measurement/battery-testers/",
+            "product_count": 22,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电源 - 台式",
+            "url": "https://www.mouser.cn/c/test-measurement/power-supplies-bench-top/",
+            "product_count": 445,
+            "is_strict_level3": false
+          },
+          {
+            "name": "光纤测试",
+            "url": "https://www.mouser.cn/c/test-measurement/fiber-optic-testing/",
+            "product_count": 243,
+            "is_strict_level3": false
+          },
+          {
+            "name": "环境检测设备",
+            "url": "https://www.mouser.cn/c/test-measurement/environmental-test-equipment/",
+            "product_count": 624,
+            "is_strict_level3": false
+          },
+          {
+            "name": "直流电子负载",
+            "url": "https://www.mouser.cn/c/test-measurement/dc-electronic-loads/",
+            "product_count": 69,
+            "is_strict_level3": false
+          },
+          {
+            "name": "空气质量检测仪与气体探测器",
+            "url": "https://www.mouser.cn/c/test-measurement/air-quality-meters-gas-detectors/",
+            "product_count": 35,
+            "is_strict_level3": false
+          },
+          {
+            "name": "函数发生器与合成器",
+            "url": "https://www.mouser.cn/c/test-measurement/function-generators-synthesizers/",
+            "product_count": 179,
+            "is_strict_level3": false
+          },
+          {
+            "name": "面板表",
+            "url": "https://www.mouser.cn/c/test-measurement/panel-meters/",
+            "product_count": 14905,
+            "is_strict_level3": false
+          },
+          {
+            "name": "音频/视频测试设备",
+            "url": "https://www.mouser.cn/c/test-measurement/audio-video-test-equipment/",
+            "product_count": 15,
+            "is_strict_level3": false
+          },
+          {
+            "name": "测试设备电源线",
+            "url": "https://www.mouser.cn/c/test-measurement/test-equipment-power-cords/",
+            "product_count": 4497,
+            "is_strict_level3": false
+          },
+          {
+            "name": "测试设备配件",
+            "url": "https://www.mouser.cn/c/test-measurement/test-equipment-accessories/",
+            "product_count": 11815,
+            "is_strict_level3": false
+          },
+          {
+            "name": "绝缘测试器/兆欧计",
+            "url": "https://www.mouser.cn/c/test-measurement/insulation-testers-megohmmeters/",
+            "product_count": 50,
+            "is_strict_level3": false
+          },
+          {
+            "name": "热像仪",
+            "url": "https://www.mouser.cn/c/test-measurement/thermal-imaging-cameras/",
+            "product_count": 255,
+            "is_strict_level3": false
+          },
+          {
+            "name": "校准、保修与服务计划",
+            "url": "https://www.mouser.cn/c/test-measurement/calibration-warranties-service-plans/",
+            "product_count": 4185,
+            "is_strict_level3": false
+          },
+          {
+            "name": "校验设备",
+            "url": "https://www.mouser.cn/c/test-measurement/calibration-equipment/",
+            "product_count": 1161,
+            "is_strict_level3": false
+          },
+          {
+            "name": "温度计",
+            "url": "https://www.mouser.cn/c/test-measurement/thermometers/",
+            "product_count": 86,
+            "is_strict_level3": false
+          },
+          {
+            "name": "频率计数器",
+            "url": "https://www.mouser.cn/c/test-measurement/frequency-counters/",
+            "product_count": 42,
+            "is_strict_level3": false
+          },
+          {
+            "name": "数据记录与采集",
+            "url": "https://www.mouser.cn/c/test-measurement/datalogging-acquisition/",
+            "product_count": 673,
+            "is_strict_level3": false
+          },
+          {
+            "name": "源测量单元—SMU",
+            "url": "https://www.mouser.cn/c/test-measurement/source-measure-units-smus/",
+            "product_count": 108,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "热管理产品": {
+    "url": "https://www.mouser.cn/c/thermal-management/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "LED散热片和散热基板",
+            "url": "https://www.mouser.cn/c/thermal-management/led-heat-sinks-thermal-substrates/",
+            "product_count": 138,
+            "is_strict_level3": false
+          },
+          {
+            "name": "Peltier热电模块",
+            "url": "https://www.mouser.cn/c/thermal-management/thermoelectric-peltier-modules/",
+            "product_count": 1010,
+            "is_strict_level3": false
+          },
+          {
+            "name": "风扇与鼓风机",
+            "url": "https://www.mouser.cn/c/thermal-management/fans-blowers/",
+            "product_count": 21918,
+            "is_strict_level3": false
+          },
+          {
+            "name": "外壳加热器",
+            "url": "https://www.mouser.cn/c/thermal-management/enclosure-heaters/",
+            "product_count": 64,
+            "is_strict_level3": false
+          },
+          {
+            "name": "再循环冷却器",
+            "url": "https://www.mouser.cn/c/thermal-management/recirculating-chillers/",
+            "product_count": 223,
+            "is_strict_level3": false
+          },
+          {
+            "name": "导热接口产品",
+            "url": "https://www.mouser.cn/c/thermal-management/thermal-interface-products/",
+            "product_count": 5076,
+            "is_strict_level3": false
+          },
+          {
+            "name": "空调",
+            "url": "https://www.mouser.cn/c/thermal-management/air-conditioners/",
+            "product_count": 154,
+            "is_strict_level3": false
+          },
+          {
+            "name": "换热器",
+            "url": "https://www.mouser.cn/c/thermal-management/heat-exchangers/",
+            "product_count": 1523,
+            "is_strict_level3": false
+          },
+          {
+            "name": "热电组件",
+            "url": "https://www.mouser.cn/c/thermal-management/thermoelectric-assemblies/",
+            "product_count": 336,
+            "is_strict_level3": false
+          },
+          {
+            "name": "热敏电阻",
+            "url": "https://www.mouser.cn/c/thermal-management/thermistors/",
+            "product_count": 8445,
+            "is_strict_level3": false
+          },
+          {
+            "name": "液冷连接器和配件",
+            "url": "https://www.mouser.cn/c/thermal-management/liquid-cooling-connectors-accessories/",
+            "product_count": 225,
+            "is_strict_level3": false
+          },
+          {
+            "name": "液冷板、液冷和热管道",
+            "url": "https://www.mouser.cn/c/thermal-management/liquid-cold-plates-liquid-cooling-heat-pipes/",
+            "product_count": 1493,
+            "is_strict_level3": false
+          },
+          {
+            "name": "散热片",
+            "url": "https://www.mouser.cn/c/thermal-management/heat-sinks/",
+            "product_count": 113153,
+            "is_strict_level3": false
+          },
+          {
+            "name": "温度传感器",
+            "url": "https://www.mouser.cn/c/thermal-management/temperature-sensors/",
+            "product_count": 6786,
+            "is_strict_level3": false
+          },
+          {
+            "name": "温度保险丝",
+            "url": "https://www.mouser.cn/c/thermal-management/thermal-cutoffs/",
+            "product_count": 1565,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "射频与无线产品": {
+    "url": "https://www.mouser.cn/c/rf-wireless/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "NFC/RFID解决方案",
+            "url": "https://www.mouser.cn/c/rf-wireless/nfc-rfid-solutions/",
+            "product_count": 1180,
+            "is_strict_level3": false
+          },
+          {
+            "name": "RF 电感器",
+            "url": "https://www.mouser.cn/c/rf-wireless/rf-inductors/",
+            "product_count": 54404,
+            "is_strict_level3": false
+          },
+          {
+            "name": "RF 测试设备",
+            "url": "https://www.mouser.cn/c/rf-wireless/rf-test-equipment/",
+            "product_count": 171,
+            "is_strict_level3": false
+          },
+          {
+            "name": "RF晶体管",
+            "url": "https://www.mouser.cn/c/rf-wireless/rf-transistors/",
+            "product_count": 920,
+            "is_strict_level3": false
+          },
+          {
+            "name": "RF集成电路",
+            "url": "https://www.mouser.cn/c/rf-wireless/rf-integrated-circuits/",
+            "product_count": 15079,
+            "is_strict_level3": false
+          },
+          {
+            "name": "天线及配件",
+            "url": "https://www.mouser.cn/c/rf-wireless/antennas-accessories/",
+            "product_count": 12699,
+            "is_strict_level3": false
+          },
+          {
+            "name": "无线模块",
+            "url": "https://www.mouser.cn/c/rf-wireless/wireless-modules/",
+            "product_count": 5078,
+            "is_strict_level3": false
+          },
+          {
+            "name": "射频/无线开发工具",
+            "url": "https://www.mouser.cn/c/rf-wireless/rf-wireless-development-tools/",
+            "product_count": 16304,
+            "is_strict_level3": false
+          },
+          {
+            "name": "射频电阻器",
+            "url": "https://www.mouser.cn/c/rf-wireless/rf-resistors/",
+            "product_count": 1398,
+            "is_strict_level3": false
+          },
+          {
+            "name": "射频电容器",
+            "url": "https://www.mouser.cn/c/rf-wireless/rf-capacitors/",
+            "product_count": 61700,
+            "is_strict_level3": false
+          },
+          {
+            "name": "射频电缆和连接器",
+            "url": "https://www.mouser.cn/c/rf-wireless/rf-cables-connectors/",
+            "product_count": 196526,
+            "is_strict_level3": false
+          },
+          {
+            "name": "射频继电器",
+            "url": "https://www.mouser.cn/c/rf-wireless/rf-relays/",
+            "product_count": 1760,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  },
+  "嵌入式解决方案": {
+    "url": "https://www.mouser.cn/c/embedded-solutions/",
+    "children": {
+      "_DIRECT_": {
+        "url": "",
+        "children": [
+          {
+            "name": "工程工具",
+            "url": "https://www.mouser.cn/c/embedded-solutions/engineering-tools/",
+            "product_count": 83067,
+            "is_strict_level3": false
+          },
+          {
+            "name": "无线与射频模块",
+            "url": "https://www.mouser.cn/c/embedded-solutions/wireless-rf-modules/",
+            "product_count": 16574,
+            "is_strict_level3": false
+          },
+          {
+            "name": "内存和数据存储器",
+            "url": "https://www.mouser.cn/c/embedded-solutions/memory-data-storage/",
+            "product_count": 37527,
+            "is_strict_level3": false
+          },
+          {
+            "name": "计算",
+            "url": "https://www.mouser.cn/c/embedded-solutions/computing/",
+            "product_count": 14788,
+            "is_strict_level3": false
+          },
+          {
+            "name": "以太网和通信模块",
+            "url": "https://www.mouser.cn/c/embedded-solutions/ethernet-communication-modules/",
+            "product_count": 13208,
+            "is_strict_level3": false
+          },
+          {
+            "name": "电源管理模块",
+            "url": "https://www.mouser.cn/c/embedded-solutions/power-management-modules/",
+            "product_count": 1040,
+            "is_strict_level3": false
+          },
+          {
+            "name": "加速器卡",
+            "url": "https://www.mouser.cn/c/embedded-solutions/accelerator-cards/",
+            "product_count": 91,
+            "is_strict_level3": false
+          },
+          {
+            "name": "传感器模块",
+            "url": "https://www.mouser.cn/c/embedded-solutions/sensor-modules/",
+            "product_count": 1568,
+            "is_strict_level3": false
+          },
+          {
+            "name": "其他模块",
+            "url": "https://www.mouser.cn/c/embedded-solutions/other-modules/",
+            "product_count": 228,
+            "is_strict_level3": false
+          },
+          {
+            "name": "软件",
+            "url": "https://www.mouser.cn/c/embedded-solutions/software/",
+            "product_count": 1577,
+            "is_strict_level3": false
+          },
+          {
+            "name": "视频模块",
+            "url": "https://www.mouser.cn/c/embedded-solutions/video-modules/",
+            "product_count": 147,
+            "is_strict_level3": false
+          },
+          {
+            "name": "显示模块",
+            "url": "https://www.mouser.cn/c/embedded-solutions/display-modules/",
+            "product_count": 1012,
+            "is_strict_level3": false
+          },
+          {
+            "name": "音频模块",
+            "url": "https://www.mouser.cn/c/embedded-solutions/audio-modules/",
+            "product_count": 81,
+            "is_strict_level3": false
+          },
+          {
+            "name": "能量采集模块",
+            "url": "https://www.mouser.cn/c/embedded-solutions/energy-harvesting-modules/",
+            "product_count": 27,
+            "is_strict_level3": false
+          },
+          {
+            "name": "接口模块",
+            "url": "https://www.mouser.cn/c/embedded-solutions/interface-modules/",
+            "product_count": 2946,
+            "is_strict_level3": false
+          },
+          {
+            "name": "数据转换模块",
+            "url": "https://www.mouser.cn/c/embedded-solutions/data-conversion-modules/",
+            "product_count": 15,
+            "is_strict_level3": false
+          },
+          {
+            "name": "模块配件",
+            "url": "https://www.mouser.cn/c/embedded-solutions/modules-accessories/",
+            "product_count": 1794,
+            "is_strict_level3": false
+          }
+        ]
+      }
+    }
+  }
+}
